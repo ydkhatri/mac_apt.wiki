@@ -14,3 +14,59 @@ The framework does the heavy lifting, parsing of disk/volume image and offers a 
 
 So far, we've tested this on OSX 10.9 (Mavericks) through 10.12 (Sierra).
 
+### Running mac_apt
+
+There are 2 main launch scripts
+
+| Script | When to use? |
+| ------ | --------     |
+| mac_apt.py | Use with full disk/volume images as input |
+| mac_apt_singleplugin.py | Use with individual artifact files as input. This is when you do not have the full image but you have key files like com.apple.airport.preferences.plist to analyze. |
+
+Running the -h option will show you the optional and required parameters.
+
+    C:\Users\khatri>python c:\mac_apt\mac_apt.py -h
+    usage: mac_apt.py [-h] [-o OUTPUT_PATH] [-x] [-c] [-s] [-l LOG_LEVEL]
+                      input_type input_path plugin [plugin ...]
+    
+    mac_apt is a framework to process forensic artifacts on a Mac OSX system
+    You are running macOS Artifact Parsing Tool version 0.1
+    
+    positional arguments:
+      input_type            Specify Input type as either E01, DD or MOUNTED
+      input_path            Path to OSX image/volume
+      plugin                Plugins to run (space seperated). 'ALL' will process every available plugin
+    
+    optional arguments:
+      -h, --help            show this help message and exit
+      -o OUTPUT_PATH, --output_path OUTPUT_PATH
+                            Path where output files will be created
+      -x, --xlsx            Save output in excel spreadsheet(s)
+      -c, --csv             Save output as CSV files (Default option if no output type selected)
+      -s, --sqlite          Save output in an sqlite database
+      -l LOG_LEVEL, --log_level LOG_LEVEL
+                            Log levels: INFO, DEBUG, WARNING, ERROR, CRITICAL (Default is INFO)
+    
+    The following plugins are available:
+        ALL                 Processes all plugins
+        WIFI                Gets wifi network information from the
+                            com.apple.airport.preferences.plist file
+        BASICINFO           Gets basic machine and OS configuration like SN,
+                            timezone, computer name, last logged in user, HFS info,
+                            etc..
+        DOMAINS             Get information about ActiveDirectory Domain(s) that
+                            this mac is connected to
+        INSTALLHISTORY      Parses the InstallHistory.plist to get software
+                            installation history
+        NETWORKING          Gets network related information - Interfaces, last IP
+                            addresses, MAC address, etc..
+        NOTIFICATIONS       Reads notification databases
+        RECENTITEMS         Gets recently accessed Servers, Documents, Hosts &
+                            Applications from .plist and .sfl files. Also gets
+                            recent searches and places for each user
+        SAFARI              Gets internet history, downloaded file information,
+                            cookies and more from Safari caches
+        SPOTLIGHTSHORTCUTS  Gets user typed data in the spotlight bar, used to
+                            launch applications and documents
+        USERS               Gets local and domain user information like name, UID,
+                            UUID, GID, homedir & Darwin paths
