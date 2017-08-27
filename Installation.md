@@ -12,7 +12,7 @@ The files will be named pytsk3-xxxx.win32-py2.7.msi & pyewf-xxxx.win32-py2.7.msi
 ### Install other dependencies:
 `pip install biplist tzlocal construct xlsxwriter`
 
-Download lzfse.pyd and place it in your **Python27\Lib\site-packages** folder. This is a pre-compiled 32 bit dll used to decompress lzvn/lzfse compressed files on HFS+. If you wish to compile this yourself, get the source from [Pylzfse](https://github.com/ydkhatri/pylzfse)
+Copy lzfse.pyd found in the /lzfse_dll folder of this project into your **Python27\Lib\site-packages** folder. This is a pre-compiled 32 bit dll used to decompress lzvn/lzfse compressed files on HFS+. If you wish to compile this yourself, get the source from [Pylzfse](https://github.com/ydkhatri/pylzfse)
 
 ## Linux (Debian/Ubuntu)
 Update your package manager first using `sudo apt-get update`
