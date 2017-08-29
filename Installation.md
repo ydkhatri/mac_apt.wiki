@@ -56,10 +56,8 @@ Unzip and compile:
 On Windows, if you have an old installation of Python2.7, you may not have the latest sqlite library. It is recommended to update your version of sqlite3.dll to the latest one, go to: [[https://sqlite.org/download.html]]. Download and copy the sqlite3.dll file to the DLLs folder inside your python installation folder. Replace the old file with new one.
 
 ### Enum
-If you get an error regarding enum (‘No module named enum’ or ‘cannot import name IntEnum’), then run the following:
-For Linux:
-
-`sudo pip install --upgrade pip enum34`
-For Windows:
-
-`sudo pip install --upgrade pip enum34`
+If you get an error regarding enum (‘No module named enum’ or ‘cannot import name IntEnum’), then run the following-  
+For Linux:  
+`sudo pip install --upgrade pip enum34`  
+For Windows:  
+`pip install --upgrade pip enum34`
