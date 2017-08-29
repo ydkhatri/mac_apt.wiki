@@ -57,5 +57,9 @@ On Windows, if you have an old installation of Python2.7, you may not have the l
 
 ### Enum
 If you get an error regarding enum (‘No module named enum’ or ‘cannot import name IntEnum’), then run the following:
+For Linux:
+
+`sudo pip install --upgrade pip enum34`
+For Windows:
 
 `sudo pip install --upgrade pip enum34`
