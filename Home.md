@@ -21,7 +21,7 @@ There are 2 main launch scripts
 | Script | When to use? |
 | ------ | --------     |
 | mac_apt.py | Use with full disk/volume images as input |
-| mac_apt_singleplugin.py | Use with individual artifact files as input. This is when you do not have the full image but you have key files like com.apple.airport.preferences.plist to analyze. |
+| mac_apt_singleplugin.py | Use with individual artifact files as input. This is when you do not have the full image but you have key files like com.apple.airport.preferences.plist to analyze. (Not every plugin supports this!) |
 
 Running the -h option will show you the optional and required parameters.
 
