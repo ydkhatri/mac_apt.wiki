@@ -51,6 +51,7 @@ Running the -h option will show you the optional and required parameters.
         ALL                 Processes all plugins
         WIFI                Gets wifi network information from the
                             com.apple.airport.preferences.plist file
+        BASHSESSIONS        Reads bash (Terminal) sessions & history for every user
         BASICINFO           Gets basic machine and OS configuration like SN,
                             timezone, computer name, last logged in user, HFS info,
                             etc..
