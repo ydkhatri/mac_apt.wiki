@@ -63,9 +63,11 @@ Running the -h option will show you the optional and required parameters.
         NETWORKING          Gets network related information - Interfaces, last IP
                             addresses, MAC address, etc..
         NOTIFICATIONS       Reads notification databases
-        RECENTITEMS         Gets recently accessed Servers, Documents, Hosts &
-                            Applications from .plist and .sfl files. Also gets
-                            recent searches and places for each user
+        PRINTJOBS           Parses CUPS spooled print jobs to get information about
+                            files/commands sent to a printer
+        RECENTITEMS         Gets recently accessed Servers, Documents, Hosts, 
+                            Volumes & Applications from .plist and .sfl files. Also 
+                            gets recent searches and places for each user
         SAFARI              Gets internet history, downloaded file information,
                             cookies and more from Safari caches
         SPOTLIGHTSHORTCUTS  Gets user typed data in the spotlight bar, used to
