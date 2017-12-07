@@ -73,4 +73,5 @@ Running the -h option will show you the optional and required parameters.
         SPOTLIGHTSHORTCUTS  Gets user typed data in the spotlight bar, used to
                             launch applications and documents
         USERS               Gets local and domain user information like name, UID,
-                            UUID, GID, homedir & Darwin paths
+                            UUID, GID, homedir & Darwin paths. Also extracts auto-
+                            login stored passwords and deleted user info
