@@ -11,8 +11,9 @@ The framework does the heavy lifting, parsing of disk/volume image and offers a 
 * XLSX, CSV, Sqlite outputs
 * Analyzed files/artifacts are exported for later review
 * zlib, lzvn, lzfse compressed files are supported!
+* APFS volumes are supported!
 
-So far, we've tested this on OSX 10.9 (Mavericks) through 10.12 (Sierra).
+So far, we've tested this on OSX 10.9 (Mavericks) through 10.13 (HighSierra).
 
 ### Running mac_apt
 
