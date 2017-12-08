@@ -10,7 +10,7 @@ Download and run pytsk and pyewf installers from:
 The files will be named pytsk3-xxxx.win32-py2.7.msi & pyewf-xxxx.win32-py2.7.msi
 
 ### Install other dependencies:
-`pip install biplist tzlocal construct xlsxwriter kaitai-struct pkipplib`
+`pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
 
 Copy lzfse.pyd found in the /lzfse_dll folder of this project into your **Python27\Lib\site-packages** folder. This is a pre-compiled 32 bit dll used to decompress lzvn/lzfse compressed files on HFS+. If you wish to compile this yourself, get the source from [Pylzfse](https://github.com/ydkhatri/pylzfse)
 
@@ -34,7 +34,7 @@ Unzip it, then build and install:
     sudo python setup.py install
 ### Installing biplist, tzlocal, xlsxwriter & construct
 
-`sudo pip install biplist tzlocal construct xlsxwriter kaitai-struct pkipplib`
+`sudo pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
 
 
 ### Installing pyewf
