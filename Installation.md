@@ -32,9 +32,6 @@ Unzip it, then build and install:
 
     python setup.py build
     sudo python setup.py install
-### Installing biplist, tzlocal, xlsxwriter & construct
-
-`sudo pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
 
 
 ### Installing pyewf
@@ -49,6 +46,11 @@ Unzip and compile:
     make
     sudo make install
     sudo ldconfig
+
+### Installing other dependencies
+
+`sudo pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
+
 
 ## Possible run-time Errors
 
