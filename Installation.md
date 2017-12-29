@@ -17,21 +17,20 @@ Copy lzfse.pyd found in the /lzfse_dll folder of this project into your **Python
 ## Linux (Debian/Ubuntu)
 Update your package manager first using `sudo apt-get update`
 
+Install pip using `sudo apt-get install python-pip`
+
 ### Build, compile and Install pylzfse (tested on ubuntu 14.04 32bit)
 
-    sudo apt-get install git
-    sudo apt-get install python-dev
+    sudo apt-get install git python-dev
     git clone --recursive https://github.com/ydkhatri/pylzfse
     cd pylzfse
     python setup.py build
     sudo python setup.py install
 
-### Installing tsk and pytsk
-Download pytsk3-xxxx.tar.gz from [[https://github.com/py4n6/pytsk/releases]]
-Unzip it, then build and install:
+### Installing pytsk
+Install pytsk3 version 20170802, the later versions are not fully tested and known to have issues with mac_apt.
 
-    python setup.py build
-    sudo python setup.py install
+`sudo pip install pytsk3==20170802`
 
 
 ### Installing pyewf
