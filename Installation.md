@@ -1,5 +1,5 @@
 The following platforms have been tested - Windows and Linux.
-The project is currently only 32-bit python 2.7 compatible.
+The project is currently only python 2.7 compatible.
 
 ## Windows
 
@@ -49,6 +49,58 @@ Unzip and compile:
 ### Installing other dependencies
 
 `sudo pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
+
+
+## macOS (OSX)
+Install [Homebrew](https://brew.sh/). You will need this to install the other components.
+
+### Install python2.7, pip & git
+macOS already ships with python 2.7, however it does not come with pip or python dev libraries. Also it is not recommended to try to alter the installed python framework or upgrade any of the installed packages. There is also the fact that many of these packages are under System Integrity Protection and macOS will not let you alter them! So we install another instance of python using brew, this will automatically get pip and python-devel. Let's also install git with brew.
+
+    brew install python2 git
+
+In order to avoid confusion about python libraries, we will lock down our environment using virtualenv. This way any 
+dependencies we install/upgrade/remove will only affect that instance and nothing else. This will avoid hours of frustration later!
+
+    sudo pip2 install --upgrade virtualenv
+
+Now go to the extracted mac_apt folder, from here create the virtual environment, we just call it 'env' here.
+
+    cd mac_apt
+    virtualenv --python python2  env
+
+Now activate 'env' with command:
+
+    source env/bin/activate
+
+Your environment is setup and ready for use. When you are done with the rest of the installation and need to go back to the regular shell, type `deactivate`.
+
+### Build, compile and Install pylzfse (tested on High Sierra 10.13)
+
+    git clone --recursive https://github.com/ydkhatri/pylzfse
+    cd pylzfse
+    python setup.py build
+    python setup.py install
+
+### Installing pytsk
+Install pytsk3 version 20170802, the later versions are not fully tested and known to have issues with mac_apt.
+
+`pip install pytsk3==20170802`
+
+You should not need 'sudo' here, as its only writing to our custom environment.
+
+### Installing pyewf
+
+Download libewf-20171104.tar.gz from [[https://github.com/libyal/libewf/releases]]
+Unzip and compile:
+
+    ./configure --enable-python --with-pyprefix
+    make
+    sudo make install
+
+### Installing other dependencies
+
+`pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
 
 
 ## Possible run-time Errors
