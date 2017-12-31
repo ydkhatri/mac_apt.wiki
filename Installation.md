@@ -1,7 +1,7 @@
 The following platforms have been tested - Windows and Linux.
 The project is currently only python 2.7 compatible.
 
-## Windows
+# Windows
 
 ### Installing pytsk & pyewf dependencies:
 Download and run pytsk and pyewf installers from:
@@ -14,7 +14,7 @@ The files will be named pytsk3-xxxx.win32-py2.7.msi & pyewf-xxxx.win32-py2.7.msi
 
 Copy lzfse.pyd found in the /lzfse_dll folder of this project into your **Python27\Lib\site-packages** folder. This is a pre-compiled 32 bit dll used to decompress lzvn/lzfse compressed files on HFS+/APFS. If you wish to compile this yourself, get the source from [Pylzfse](https://github.com/ydkhatri/pylzfse)
 
-## Linux (Debian/Ubuntu)
+# Linux (Debian/Ubuntu)
 Update your package manager first using `sudo apt-get update`
 
 Install pip using `sudo apt-get install python-pip`
@@ -51,7 +51,7 @@ Unzip and compile:
 `sudo pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
 
 
-## macOS (OSX)
+# macOS (OSX)
 Install [Homebrew](https://brew.sh/). You will need this to install the other components.
 
 ### Install python2.7, pip & git
@@ -73,9 +73,9 @@ Now activate 'env' with command:
 
     source env/bin/activate
 
-Your environment is setup and ready for use. When you are done with the rest of the installation and need to go back to the regular shell, type `deactivate`.
+Your environment is setup and ready for use. When you are done with the rest of the installation and need to go back to the regular shell, type `deactivate`. Run all the commands below in this activated shell only.
 
-### Build, compile and Install pylzfse (tested on High Sierra 10.13)
+### Build, compile and Install pylzfse (tested on Yosemite-10.10 and High Sierra-10.13)
 
     git clone --recursive https://github.com/ydkhatri/pylzfse
     cd pylzfse
@@ -102,6 +102,10 @@ Unzip and compile:
 
 `pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
 
+Now that all dependencies are installed, you can run `python mac_apt.py -h` to run the script (-h shows you available options). You can deactivate the virtualenv when done. 
+
+**Note: Every time you need to run the script you have to open a terminal and activate the virtualenv as shown above**
+***
 
 ## Possible run-time Errors
 
