@@ -64,7 +64,7 @@ dependencies we install/upgrade/remove will only affect that instance and nothin
 
     sudo pip2 install --upgrade virtualenv
 
-Now go to the extracted mac_apt folder, from here create the virtual environment, we just call it 'env' here.
+Now go to the extracted mac_apt (source code) folder, from here create the virtual environment, we just call it 'env' here.
 
     cd mac_apt
     virtualenv --python python2  env
