@@ -19,7 +19,7 @@ Update your package manager first using `sudo apt-get update`
 
 Install pip using `sudo apt-get install python-pip`
 
-### Build, compile and Install pylzfse (tested on ubuntu 14.04 32bit)
+### Build, compile and Install pylzfse (tested on ubuntu 14.04 32bit & 16.04 64 bit)
 
     sudo apt-get install git python-dev
     git clone --recursive https://github.com/ydkhatri/pylzfse
