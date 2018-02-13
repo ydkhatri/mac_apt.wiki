@@ -1,5 +1,6 @@
-The following platforms have been tested - Windows and Linux.
+The following platforms have been tested - Windows, Linux & macOS.
 The project is currently only python 2.7 compatible.
+Standalone compiled binaries are available for Windows and macOS [here](https://github.com/ydkhatri/mac_apt/releases), this guide is only for running mac_apt from source code. 
 
 # Windows
 
@@ -55,7 +56,7 @@ Unzip and compile:
 Install [Homebrew](https://brew.sh/). You will need this to install the other components.
 
 ### Install python2.7, pip & git
-macOS already ships with python 2.7, however it does not come with pip or python dev libraries. Also it is not recommended to try to alter the installed python framework or upgrade any of the installed packages. There is also the fact that many of these packages are under System Integrity Protection and macOS will not let you alter them! So we install another instance of python using brew, this will automatically get pip and python-devel. Let's also install git with brew.
+macOS already ships with python 2.7, however it does not come with pip or python dev libraries. It is not recommended to try to alter the installed python framework or upgrade any of the installed packages. There is also the fact that many of these packages are under System Integrity Protection and macOS will not let you alter them! So we install another instance of python using brew, this will automatically get pip and python-devel. Let's also install git with brew.
 
     brew install python2 git
 
