@@ -11,7 +11,7 @@ Download and run pytsk and pyewf installers from:
 The files will be named pytsk3-xxxx.win32-py2.7.msi & pyewf-xxxx.win32-py2.7.msi
 
 ### Install other dependencies:
-`pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
+`pip install biplist tzlocal construct==2.8.10 xlsxwriter enum34 kaitaistruct pkipplib`
 
 Copy lzfse.pyd found in the /lzfse_dll folder of this project into your **Python27\Lib\site-packages** folder. This is a pre-compiled 32 bit dll used to decompress lzvn/lzfse compressed files on HFS+/APFS. If you wish to compile this yourself, get the source from [Pylzfse](https://github.com/ydkhatri/pylzfse)
 
@@ -49,7 +49,7 @@ Unzip and compile:
 
 ### Installing other dependencies
 
-`sudo pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
+`sudo pip install biplist tzlocal construct==2.8.10 xlsxwriter enum34 kaitaistruct pkipplib`
 
 
 # macOS (OSX)
@@ -101,7 +101,7 @@ Unzip and compile:
 
 ### Installing other dependencies
 
-`pip install biplist tzlocal construct xlsxwriter enum34 kaitaistruct pkipplib`
+`pip install biplist tzlocal construct==2.8.10 xlsxwriter enum34 kaitaistruct pkipplib`
 
 Now that all dependencies are installed, you can run `python mac_apt.py -h` to run the script (-h shows you available options). You can deactivate the virtualenv when done. 
 
