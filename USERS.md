@@ -1,4 +1,4 @@
-The USERS plugin collects information about current and deleted users on the system. It returns basic account info, creation info, password info, last successful/failed logon and directory related information. _Not all information is available in every version of macOS!_ 
+The USERS plugin collects information about current and deleted users on the system. If the mac is connected to a windows domain, then domain users will also be listed. It returns basic account info, creation info, password info, last successful/failed logon and directory related information. _Not all information is available in every version of macOS!_ 
 
 If the system has auto-login enabled, then the stored password is decrypted and made available here.
 
