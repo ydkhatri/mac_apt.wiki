@@ -1,4 +1,4 @@
-The BASHSESSIONS plugin collects terminal history and sessions from users. The plugin pulls the _.sh_history_ file from the user's home directory, or alternatively the _.bash_history_ file from root's directory. 
+The BASHSESSIONS plugin collects terminal history and sessions from users. The plugin pulls the _.sh_history_ file for the root and the _.bash_history_ file from every user's profile folder. For macOS El Capitan and higher, it will also parse the bash session contained in the ~/.bash_sessions folder for each user. Read more about how this is interpreted [here](https://www.swiftforensics.com/2018/05/bash-sessions-in-macos.html).
 
 This plugin does not support standalone mode.
 
@@ -9,14 +9,14 @@ This plugin does not support standalone mode.
 
 | Field Name  | Notes |
 | ------------- | ------------- |
-| Source_Type | -  |
-| Session_Start | -  |
-| Session_End | -  |
-| new_content | -  |
-| all_content | -  |
-| User | -  |
-| Session_GUID | -  |
-| Source | -  |
+| Source_Type | Bash_Session or Bash_History |
+| Session_Start | Timestamp when session (terminal) windows was launched  |
+| Session_End | Timestamp when session was closed |
+| new_content | Content from this session |
+| all_content | All previous session content + this session content |
+| User | User who launched terminal |
+| Session_GUID | UUID for session |
+| Source | Source File |
 
 [![](https://drive.google.com/uc?export=view&id=19NCKfR8e5Gn6AABBSvgS6QRHIgmkVx1n)](https://drive.google.com/uc?export=view&id=19NCKfR8e5Gn6AABBSvgS6QRHIgmkVx1n)
 Output shown above is incomplete.
