@@ -1,4 +1,4 @@
-The WIFI information from connected wireless networks. Parses information from _/Library/Preferences/SystemConfiguration/com.apple.airport.preferences.plist_.
+This plugin gets stored WIFI information from previously connected wireless networks. The information is fetched from _/Library/Preferences/SystemConfiguration/com.apple.airport.preferences.plist_.
 
 This plugin supports standalone mode.
 
