@@ -1,8 +1,8 @@
-The NOTIFICATIONS plugin parses data from a SQLite database file located at the paths below. The location for this database has changed after Yosemite. 
+The SAFARI plugin gets Browser History, Topsites (frequently visited sites), Bookmarks, Downloaded file listing, Last session info, Extension and Reading List data from several plist and database files listed at the paths below. It also gets some preferences and last used settings such as recent searches and application launch times.
 
 | macOS Version | Path |
 |---------------|------|
-| Lion, Mtn Lion, Mavericks, | /Users/{USER}/Library/Safari |
+| Lion, Mtn Lion, Mavericks, | /Users/{USER}/Library/Safari/* |
 | Yosemite, ElCap, Sierra, High Sierra | /Users/{USER}/Library/Preferences/com.apple.safari.plist |
 
 This plugin supports standalone mode.
