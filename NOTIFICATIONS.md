@@ -3,9 +3,10 @@ The NOTIFICATIONS plugin parses data from a SQLite database file located at the 
 | macOS Version | Path |
 |---------------|------|
 | Snow Leopard, Lion, Mountain Lion, Mavericks | /Users/{USER}/Library/Application Support/NotificationCenter/<GUID>.db |
-| Yosemite, El Capitan, Sierra, High Sierra | /private/var/folders/xx/yyyyyyy/0/com.apple.notificationcenter/db<b>*</b> |
+| Yosemite, El Capitan, Sierra | DARWIN_USER_DIR/com.apple.notificationcenter/db/db |
+| High Sierra | DARWIN_USER_DIR/com.apple.notificationcenter/db2/db |
 
-*This path is determined by the Darwin User Entry.
+*DARWIN_USER_DIR path will be /private/var/folders/**xx/yyyyyyy**/0 where **xx/yyyyyyy** looks like a random string and is different for every user.
  
 This plugin supports standalone mode.
 
