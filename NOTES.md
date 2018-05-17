@@ -1,7 +1,8 @@
-The NOTES plugin gets data stored in the default Notes app that ships with macOS. The locations of the database vary depending on version of macOS and are listed below. For more information on how to interpret this data, read the blog post [here](https://www.swiftforensics.com/2018/02/reading-notes-database-on-macos.html).
+The NOTES plugin gets data stored in the default Notes app that ships with macOS. The locations of the database vary depending on version of macOS and are listed below. For more information on how the data is interpreted, read the blog post [here](https://www.swiftforensics.com/2018/02/reading-notes-database-on-macos.html).
 
 | macOS Version | Path |
 |---------------|------|
+| Mountain Lion | /Users/[user]/Library/Containers/com.apple.Notes/Data/Library/Notes/**NotesV1**.storedata |
 | Mavericks | /Users/[user]/Library/Containers/com.apple.Notes/Data/Library/Notes/**NotesV2**.storedata |
 | Yosemite | /Users/[user]/Library/Containers/com.apple.Notes/Data/Library/Notes/**NotesV4**.storedata |
 | El Capitan | /Users/[user]/Library/Containers/com.apple.Notes/Data/Library/Notes/**NotesV6**.storedata |
