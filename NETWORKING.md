@@ -1,4 +1,4 @@
-The NETWORKING plugin is split into three parts. Each is explained below along with the corresponding file that is parsed. When output to an Excel Spreadsheet, there will be 3 tabs, one for each artifact. There are many places where artifacts are pulled from. See below for details.
+The NETWORKING plugin gets network interface and DHCP related information. The output of this plugin and is split into three parts. Each is explained below along with the corresponding file that is parsed. There are many places where artifacts are pulled from. See below for details.
  
 | Artifact  | File Path |
 | ------------- | ------------- |
@@ -28,7 +28,7 @@ This plugin does not support standalone mode.
 | SSID | -  |
 | Source | -  |
 
-Each item listed below is a tab. All are included when running this plugin.
+Each item listed below is an individual sheet/table. All are included when running this plugin.
 
 ### NetworkingDHCP
 
