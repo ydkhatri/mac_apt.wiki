@@ -1,4 +1,6 @@
-The USERS plugin collects information about current and deleted users on the system. It returns creation info, password info, and directory related information. See more below. 
+The USERS plugin collects information about current and deleted users on the system. It returns basic account info, creation info, password info, last successful/failed logon and directory related information. _Not all information is available in every version of macOS!_ 
+
+If the system has auto-login enabled, then the stored password is decrypted and made available here.
 
 This plugin does not support standalone mode.
 
@@ -27,4 +29,4 @@ This plugin does not support standalone mode.
 | DARWIN_USER_CACHE_DIR | -  |
 
 [![](https://drive.google.com/uc?export=view&id=1u5qBRVgcyzKwIMbBkEUNs8aDXLHlXRnE)](https://drive.google.com/uc?export=view&id=1u5qBRVgcyzKwIMbBkEUNs8aDXLHlXRnE)
-Above output is incomplete.
+_Above output is incomplete._
