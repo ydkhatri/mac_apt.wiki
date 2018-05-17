@@ -1,4 +1,4 @@
-The INSTALLHISTORY plugin parses the /Library/Receipts/InstallHistory.plist file to get programs that have been installed. 
+The INSTALLHISTORY plugin parses the /Library/Receipts/InstallHistory.plist file to get information about programs that have been installed. 
 
 This plugin supports standalone mode.
 
