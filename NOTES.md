@@ -1,4 +1,4 @@
-The NOTES plugin parses data from the notes directory based on the version of macOS installed. Paths are listed below.
+The NOTES plugin gets data stored in the default Notes app that ships with macOS. The locations of the database vary depending on version of macOS and are listed below. For more information on how to interpret this data, read the blog post [here](https://www.swiftforensics.com/2018/02/reading-notes-database-on-macos.html).
 
 | macOS Version | Path |
 |---------------|------|
