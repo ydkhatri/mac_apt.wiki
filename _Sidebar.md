@@ -6,7 +6,6 @@
 <br>[WIFI](https://github.com/ydkhatri/mac_apt/wiki/WIFI)
 <br>[BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
 <br>[BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
-<br>DOCKITEMS
 <br>DOMAINS
 <br>IMESSAGE
 <br>[INSTALLHISTORY](https://github.com/ydkhatri/mac_apt/wiki/INSTALLHISTORY)
