@@ -1,4 +1,4 @@
-The NOTIFICATIONS plugin parses data from a SQLite database file located at the paths below. The location for this database has changed after Yosemite. 
+The RECENTITEMS plugin parses data from several dozen files (per user) from the following locations. 
 
 | Description | Path |
 |---------------|------|
