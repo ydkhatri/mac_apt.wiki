@@ -24,7 +24,7 @@ ElCap_output/
 
 ### Excel Output
 The excel report contains a single tab for for Disk information and then one for each plugin run.
-![](https://i.imgur.com/B9YuTRd.png)
+![](https://drive.google.com/uc?export=view&id=1W0hr6j14Dk5Hp2ixQpT3sG7j6HU1JwD4)
 
 ![](https://i.imgur.com/3lZwYg0.png)
 
