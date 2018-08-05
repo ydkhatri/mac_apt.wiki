@@ -19,6 +19,7 @@
 <br>QUARANTINE
 <br>[RECENTITEMS](https://github.com/ydkhatri/mac_apt/wiki/RECENTITEMS)
 <br>[SAFARI](https://github.com/ydkhatri/mac_apt/wiki/SAFARI)
+<br>SPOTLIGHT
 <br>[SPOTLIGHTSHORTCUTS](https://github.com/ydkhatri/mac_apt/wiki/SPOTLIGHTSHORTCUTS)
 <br>[USERS](https://github.com/ydkhatri/mac_apt/wiki/USERS)
 
