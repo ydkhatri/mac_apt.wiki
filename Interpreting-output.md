@@ -37,5 +37,5 @@ The sqlite database report contains a single table for Disk information and then
 <hr>
 
 ### Note
-_When using running mac_apt_singleplugin.py, output will be formatted the same.
-If the image provided is not a full disk image and only contains a single volume, the **Disk Information** tab/table will not be present._
+* _When using running mac_apt_singleplugin.py, output will be formatted the same._
+* _If the image provided is not a full disk image and only contains a single volume, the **Disk Information** tab/table will not be present._
