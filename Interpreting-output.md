@@ -24,15 +24,15 @@ ElCap_output/
 
 ### Excel Output
 The excel report contains a single tab for for Disk information and then one for each plugin run.
-![](https://drive.google.com/uc?export=view&id=1W0hr6j14Dk5Hp2ixQpT3sG7j6HU1JwD4)
+![](https://drive.google.com/uc?export=view&id=1iKM8inZ7WV-scwAvuciACL9p7thbMUps)
 
-![](https://i.imgur.com/3lZwYg0.png)
+![](https://drive.google.com/uc?export=view&id=1W0hr6j14Dk5Hp2ixQpT3sG7j6HU1JwD4)
 
 <hr>
 
 ### Database Output
 The sqlite database report contains a single table for Disk information and then one table for each plugin run.
-![](https://i.imgur.com/x0HWtw9.png)
+![](https://drive.google.com/uc?export=view&id=1QAfNtI4KdmlQ0wWynpcv7iCb_D0MTMmm)
 
 <hr>
 
