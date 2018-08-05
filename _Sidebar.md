@@ -1,5 +1,5 @@
 **Getting Started**
-<br>[Home](https://github.com/ydkhatri/mac_apt/wiki/WIFI)
+<br>[Home](https://github.com/ydkhatri/mac_apt/wiki/)
 <br>[Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation)
 <br>[Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)
 
