@@ -5,10 +5,12 @@ Standalone compiled binaries are available for Windows and macOS [here](https://
 # Windows
 
 ### Installing pytsk & pyewf dependencies:
-Download and run pytsk and pyewf installers from:
+Download and run pytsk installer from:
 [[https://github.com/log2timeline/l2tbinaries/tree/master/win32]]
 
-The files will be named pytsk3-xxxx.win32-py2.7.msi & libewf-python-xxxx.win32-py2.7.msi
+The file will be named pytsk3-xxxx.win32-py2.7.msi.
+
+Download and run pyewf installer from [here](https://drive.google.com/drive/folders/1lIBaEJO3SfANfISWL63fi0It6HuKLkxE?usp=sharing).
 
 ### Install other dependencies:
 `pip install biplist tzlocal construct==2.8.10 xlsxwriter enum34 kaitaistruct pkipplib lz4`
