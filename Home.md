@@ -5,7 +5,7 @@ mac_apt is a tool to process Mac computer full disk images and extract data/meta
 mac_apt is a python based framework, which has plugins to process individual artifacts (such as Safari internet history, Network interfaces, Recently used files, Spotlight typed searches..)
 The framework does the heavy lifting, parsing of disk/volume image and offers a unified output interface, which currently supports writing out data as CSV, Sqlite and Excel formats. There is an API which plugins can use to access files and folders within the disk image. Currently DD and E01 images are supported. DMG files without compression work too. You can use a mounted image too (with limited support on windows for this feature). We even put in a native HFS parser adding support for lzvn/lzfse compressed files.
 
-#### _New in mac_apt - A native APFS parser to parse HighSierra images._
+#### _New in mac_apt - A native APFS parser to parse HighSierra images, plugins for spotlight and fsevents._
 
 ### Notable features:
 * Cross platform (no dependency on pyobjc)
