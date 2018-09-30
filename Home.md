@@ -29,11 +29,11 @@ There are 2 main launch scripts
 Running the -h option will show you the optional and required parameters.
 
     C:\Users\khatri>python c:\mac_apt\mac_apt.py -h
-    usage: mac_apt.py [-h] [-o OUTPUT_PATH] [-x] [-c] [-s] [-l LOG_LEVEL]
+    usage: mac_apt.py [-h] [-o OUTPUT_PATH] [-x] [-c] [-s] [-l LOG_LEVEL] [-u]
                       input_type input_path plugin [plugin ...]
     
     mac_apt is a framework to process forensic artifacts on a Mac OSX system
-    You are running macOS Artifact Parsing Tool version 0.1
+    You are running macOS Artifact Parsing Tool version 0.3
     
     positional arguments:
       input_type            Specify Input type as either E01, DD or MOUNTED
