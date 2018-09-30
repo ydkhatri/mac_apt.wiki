@@ -59,6 +59,7 @@ Running the -h option will show you the optional and required parameters.
                             etc..
         DOMAINS             Get information about ActiveDirectory Domain(s) that
                             this mac is connected to
+        FSEVENTS            Reads file system event logs (from .fseventsd)
         IMESSAGE            Parses iMessage conversations, exports messages and
                             attachments
         INETACCOUNTS        Reads configured internet account (iCloud, Google,
@@ -83,6 +84,7 @@ Running the -h option will show you the optional and required parameters.
                             cookies and more from Safari caches
         SPOTLIGHTSHORTCUTS  Gets user typed data in the spotlight bar, used to
                             launch applications and documents
+        SPOTLIGHT           Reads spotlight indexes on volume
         USERS               Gets local and domain user information like name, UID,
                             UUID, GID, homedir & Darwin paths. Also extracts auto-
                             login stored passwords and deleted user info
