@@ -9,6 +9,7 @@
 <br>[BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
 <br>[BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
 <br>DOMAINS
+<br>FSEVENTS
 <br>IMESSAGE
 <br>[INSTALLHISTORY](https://github.com/ydkhatri/mac_apt/wiki/INSTALLHISTORY)
 <br>NETUSAGE
