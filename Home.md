@@ -57,9 +57,12 @@ Running the -h option will show you the optional and required parameters.
         BASICINFO           Gets basic machine and OS configuration like SN,
                             timezone, computer name, last logged in user, HFS info,
                             etc..
+        BLUETOOTH           Parses System Bluetooth Artifacts
+        DOCKITEMS           Reads the Dock plist for every user
         DOMAINS             Get information about ActiveDirectory Domain(s) that
                             this mac is connected to
         FSEVENTS            Reads file system event logs (from .fseventsd)
+        IDEVICEBACKUPS      Reads and exports iPhone/iPad backup databases
         IMESSAGE            Parses iMessage conversations, exports messages and
                             attachments
         INETACCOUNTS        Reads configured internet account (iCloud, Google,
