@@ -85,9 +85,9 @@ Running the -h option will show you the optional and required parameters.
                             gets recent searches and places for each user
         SAFARI              Gets internet history, downloaded file information,
                             cookies and more from Safari caches
+        SPOTLIGHT           Reads spotlight indexes on volume
         SPOTLIGHTSHORTCUTS  Gets user typed data in the spotlight bar, used to
                             launch applications and documents
-        SPOTLIGHT           Reads spotlight indexes on volume
         USERS               Gets local and domain user information like name, UID,
                             UUID, GID, homedir & Darwin paths. Also extracts auto-
                             login stored passwords and deleted user info
