@@ -5,11 +5,12 @@
 <br>[Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)
 
 **Plugins**
-<br>[WIFI](https://github.com/ydkhatri/mac_apt/wiki/WIFI)
-<br>[BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
 <br>[BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
+<br>[BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
+<br>BLUETOOTH
 <br>DOMAINS
 <br>FSEVENTS
+<br>IDEVICEBACKUPS
 <br>IMESSAGE
 <br>INETACCOUNTS
 <br>[INSTALLHISTORY](https://github.com/ydkhatri/mac_apt/wiki/INSTALLHISTORY)
@@ -24,6 +25,7 @@
 <br>SPOTLIGHT
 <br>[SPOTLIGHTSHORTCUTS](https://github.com/ydkhatri/mac_apt/wiki/SPOTLIGHTSHORTCUTS)
 <br>[USERS](https://github.com/ydkhatri/mac_apt/wiki/USERS)
+<br>[WIFI](https://github.com/ydkhatri/mac_apt/wiki/WIFI)
 
 **Development**
 <br> Write a Plugin
