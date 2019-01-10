@@ -1,32 +1,33 @@
-**Getting Started**
-<br>[Home](https://github.com/ydkhatri/mac_apt/wiki/)
-<br>[Interpreting Output](https://github.com/ydkhatri/mac_apt/wiki/Interpreting-output)
-<br>[Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation)
-<br>[Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)
+**Getting Started**  
+- [Home](https://github.com/ydkhatri/mac_apt/wiki/)
+   - Single Artifact Mode
+- [Interpreting Output](https://github.com/ydkhatri/mac_apt/wiki/Interpreting-output)  
+- [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation)  
+- [Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)  
 
 **Plugins**
-<br>[BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
-<br>[BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
-<br>BLUETOOTH
-<br>DOMAINS
-<br>FSEVENTS
-<br>IDEVICEBACKUPS
-<br>IMESSAGE
-<br>INETACCOUNTS
-<br>[INSTALLHISTORY](https://github.com/ydkhatri/mac_apt/wiki/INSTALLHISTORY)
-<br>NETUSAGE
-<br>[NETWORKING](https://github.com/ydkhatri/mac_apt/wiki/NETWORKING)
-<br>[NOTES](https://github.com/ydkhatri/mac_apt/wiki/NOTES)
-<br>[NOTIFICATIONS](https://github.com/ydkhatri/mac_apt/wiki/NOTIFICATIONS)
-<br>PRINTJOBS
-<br>QUARANTINE
-<br>[RECENTITEMS](https://github.com/ydkhatri/mac_apt/wiki/RECENTITEMS)
-<br>[SAFARI](https://github.com/ydkhatri/mac_apt/wiki/SAFARI)
-<br>SPOTLIGHT
-<br>[SPOTLIGHTSHORTCUTS](https://github.com/ydkhatri/mac_apt/wiki/SPOTLIGHTSHORTCUTS)
-<br>[USERS](https://github.com/ydkhatri/mac_apt/wiki/USERS)
-<br>[WIFI](https://github.com/ydkhatri/mac_apt/wiki/WIFI)
+- [BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
+- [BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
+- BLUETOOTH
+- DOMAINS
+- FSEVENTS
+- IDEVICEBACKUPS
+- IMESSAGE
+- INETACCOUNTS
+- [INSTALLHISTORY](https://github.com/ydkhatri/mac_apt/wiki/INSTALLHISTORY)
+- NETUSAGE
+- [NETWORKING](https://github.com/ydkhatri/mac_apt/wiki/NETWORKING)
+- [NOTES](https://github.com/ydkhatri/mac_apt/wiki/NOTES)
+- [NOTIFICATIONS](https://github.com/ydkhatri/mac_apt/wiki/NOTIFICATIONS)
+- PRINTJOBS
+- QUARANTINE
+- [RECENTITEMS](https://github.com/ydkhatri/mac_apt/wiki/RECENTITEMS)
+- [SAFARI](https://github.com/ydkhatri/mac_apt/wiki/SAFARI)
+- SPOTLIGHT
+- [SPOTLIGHTSHORTCUTS](https://github.com/ydkhatri/mac_apt/wiki/SPOTLIGHTSHORTCUTS)
+- [USERS](https://github.com/ydkhatri/mac_apt/wiki/USERS)
+- [WIFI](https://github.com/ydkhatri/mac_apt/wiki/WIFI)
 
 **Development**
-<br> Write a Plugin
-<br> Plugin Helpers
+- Write a Plugin
+- Plugin Helpers
