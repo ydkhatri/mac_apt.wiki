@@ -5,3 +5,11 @@ mac_apt currently does not process encrypted images. For APFS encrypted images, 
 A volume is 'dirty' if it was not properly unmounted when the machine or disk was shutdown. This usually happens as a result of 'pulling the plug' (forceful shutdown) or unplugging a running (mounted) disk. Sometimes (not very often) this may occur even though the computer appeared to shutdown normally! 
 
 In such cases, APFS must then be recovered using checkpoints before it is usable/readable. This functionality is currently being built and is not available yet (but will be soon). Try the apfs-fuse project mentioned above or use another mac to mount your image, then process with mac_apt.
+
+# Live Mojave volumes
+If you are processing the local disk on macOS Mojave (10.14.x), you have to provide Terminal full access to your disk by going to   
+
+> System Preferences -> Security & Privacy -> Privacy -> Full Disk Access 
+
+and adding Terminal to the list of applications allowed.
+You can read more about it [here](http://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/).
