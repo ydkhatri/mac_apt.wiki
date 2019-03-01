@@ -6,8 +6,11 @@ A volume is 'dirty' if it was not properly unmounted when the machine or disk wa
 
 In such cases, APFS must then be recovered using checkpoints before it is usable/readable. This functionality is currently being built and is not available yet (but will be soon). Try the apfs-fuse project mentioned above or use another mac to mount your image, then process with mac_apt.
 
+# MOUNTED (live) mode
+If using the MOUNTED option, you will need to run mac_apt with `sudo` in order for it to access system files and protected folders.
+
 # Live Mojave volumes
-If you are processing the local disk on macOS Mojave (10.14.x), you have to provide Terminal full access to your disk by going to   
+If you are using the MOUNTED option to process the local disk on macOS Mojave (10.14.x), you have to provide Terminal full access to your disk by going to   
 
 > System Preferences -> Security & Privacy -> Privacy -> Full Disk Access 
 
