@@ -1,5 +1,5 @@
 # Encrypted Disk images
-mac_apt currently does not process encrypted images. For APFS encrypted images, it is recommended to use the [apfs-fuse](https://github.com/sgan81/apfs-fuse) project to mount your encrypted images, then run mac_apt to process it by pointing it to the mounted disk (using the MOUNTED option).
+mac_apt currently does not process encrypted images. For APFS encrypted images, it is recommended to use the [apfs-fuse](https://github.com/sgan81/apfs-fuse) project to mount your encrypted images, then run mac_apt to process it by pointing it to the mounted disk (using the MOUNTED option). It is recommended to run apfs-fuse on a 64bit machine.
 
 # Dirty APFS volumes
 A volume is 'dirty' if it was not properly unmounted when the machine or disk was shutdown. This usually happens as a result of 'pulling the plug' (forceful shutdown) or unplugging a running (mounted) disk. Sometimes (not very often) this may occur even though the computer appeared to shutdown normally! 
