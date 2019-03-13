@@ -43,7 +43,7 @@ Install pytsk3 version 20170802, the later versions are not fully tested and kno
 Install zlib and bzip2 for pyewf
 `sudo apt-get install libbz2-dev zlib1g-dev`
 
-Download libewf-20140802.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]
+Download libewf-20140802.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]  
 Unzip and compile:
 
     ./configure --enable-python
@@ -100,7 +100,7 @@ You should not need 'sudo' here, as its only writing to our custom environment.
 
 ### Installing pyewf
 
-Download libewf-20171104.tar.gz from [[https://github.com/libyal/libewf/releases]]
+Download libewf-20140802.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]  
 Unzip and compile:
 
     ./configure --enable-python --with-pyprefix
