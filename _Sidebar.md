@@ -3,7 +3,8 @@
    - Single Artifact Mode
 - [Interpreting Output](https://github.com/ydkhatri/mac_apt/wiki/Interpreting-output)  
 - [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation)  
-- [Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)  
+- [Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)
+   -  [Plugin Issues](https://github.com/ydkhatri/mac_apt/wiki/Plugin-Issues)  
 
 **Plugins**
 - [BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
