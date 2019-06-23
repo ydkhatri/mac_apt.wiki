@@ -1,5 +1,5 @@
 The following platforms have been tested - Windows, Linux & macOS.
-The project is currently only python 2.7 compatible.
+The master branch is only python 2.7 compatible, while py3 branch is python 3.7 compatible.
 Standalone compiled binaries are available for Windows and macOS [here](https://github.com/ydkhatri/mac_apt/releases), this guide is only for running mac_apt from source code. 
 
 # Windows
@@ -13,7 +13,11 @@ The file will be named pytsk3-xxxx.win32-py2.7.msi.
 Download and run pyewf installer from [here](https://drive.google.com/drive/folders/1lIBaEJO3SfANfISWL63fi0It6HuKLkxE?usp=sharing).
 
 ### Install other dependencies:
+#### For Python 2.7
 `pip install biplist tzlocal construct==2.8.10 xlsxwriter enum34 kaitaistruct pkipplib lz4`
+
+#### For Python 3.7
+`pip install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct pkipplib lz4`
 
 Copy lzfse.pyd found in the /lzfse_dll folder of this project into your **Python27\Lib\site-packages** folder. This is a pre-compiled 32 bit dll used to decompress lzvn/lzfse compressed files on HFS+/APFS. If you wish to compile this yourself, get the source from [Pylzfse](https://github.com/ydkhatri/pylzfse).
 
