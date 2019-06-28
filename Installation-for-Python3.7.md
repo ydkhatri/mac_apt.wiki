@@ -3,6 +3,9 @@ This guide is only for running mac_apt from source code using Python 3.7 (32/64b
 # Windows
 
 ### Installing code dependencies:
+Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe** Run the following command
+
+
 `pip install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct pkipplib lz4`
 
 ### Installing compiled dependencies:
