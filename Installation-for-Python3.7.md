@@ -23,7 +23,7 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 Install pyewf 20140807 from source. Copy pyewf.* to your python3 dir.  sudo make install did not copy to the right location. 
 `cp /usr/local/lib/python3/dist-packages/pyewf* ~/.local/lib/python3.7/site-packages/`
 
-Install pyewf 20140807 from source. Will need to copy files as above.
+Install pyvmdk from source. Will need to copy files as above.
 
 
 
