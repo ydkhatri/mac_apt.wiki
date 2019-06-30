@@ -14,4 +14,16 @@ Navigate to the /Libraries_For_Windows folder of the source code. In this folder
 Some of the dlls may have a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
 
 # Linux & Mac
-..To be updated soon..
+.. Incomplete .. To be updated soon ..
+
+`sudo apt install python3-pip`
+  
+`pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4`
+
+Install pyewf 20140807 from source. Copy pyewf.* to your python3 dir.  sudo make install did not copy to the right location. 
+`cp /usr/local/lib/python3/dist-packages/pyewf* ~/.local/lib/python3.7/site-packages/`
+
+Install pyewf 20140807 from source. Will need to copy files as above.
+
+
+
