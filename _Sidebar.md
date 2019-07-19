@@ -7,15 +7,18 @@
    -  [Plugin Issues](https://github.com/ydkhatri/mac_apt/wiki/Plugin-Issues)  
 
 **Plugins**
+- AUTOSTART
 - [BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
 - [BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
 - BLUETOOTH
 - DOMAINS
 - FSEVENTS
 - IDEVICEBACKUPS
+- IDEVICEINFO
 - IMESSAGE
 - INETACCOUNTS
 - [INSTALLHISTORY](https://github.com/ydkhatri/mac_apt/wiki/INSTALLHISTORY)
+- MSOFFICE
 - NETUSAGE
 - [NETWORKING](https://github.com/ydkhatri/mac_apt/wiki/NETWORKING)
 - [NOTES](https://github.com/ydkhatri/mac_apt/wiki/NOTES)
@@ -26,6 +29,7 @@
 - [SAFARI](https://github.com/ydkhatri/mac_apt/wiki/SAFARI)
 - SPOTLIGHT
 - [SPOTLIGHTSHORTCUTS](https://github.com/ydkhatri/mac_apt/wiki/SPOTLIGHTSHORTCUTS)
+- UNIFIEDLOGS
 - [USERS](https://github.com/ydkhatri/mac_apt/wiki/USERS)
 - [WIFI](https://github.com/ydkhatri/mac_apt/wiki/WIFI)
 
