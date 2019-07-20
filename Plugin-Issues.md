@@ -1,4 +1,4 @@
-##Issues not listed below
+## Issues not listed below
 If you can't find a resolution for your issue here, please create one in _[Issues](https://github.com/ydkhatri/mac_apt/issues)_ . 
 
 ## Spotlight
