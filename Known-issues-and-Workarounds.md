@@ -20,4 +20,4 @@ If you get an error regarding `IntEnum` or `IntFlag`, it means you have the old 
 Some of the code has a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
 
 # Plugin Errors
-Plugin related issues are listed here.
+Plugin related issues are listed [here](https://github.com/ydkhatri/mac_apt/wiki/Plugin-Issues).
