@@ -1,3 +1,6 @@
+##Issues not listed below
+If you can't find a resolution for your issue here, please create one in _[Issues](https://github.com/ydkhatri/mac_apt/issues)_ . 
+
 ## Spotlight
 You will likely get several lines in the output (and log) that look like this:  
 ```MAIN.SPOTLIGHT.SPOTLIGHT_PARSER|DEBUG|Err, could not find path for id xxxx```  
