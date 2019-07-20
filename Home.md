@@ -108,8 +108,8 @@ Here is how you can run one or more plugins. Let us assume a few parameters to u
 | Output path (where output goes) | C:\output | **-o C:\output** |
 | Output type(s) | excel & sqlite | **-x -s** |
 | Input type | E01 image | **E01** |
-| Input image path | C:\sample_images\mojave.E01 | ***C:\sample_images\mojave.E01*** |
-| Plugins to run | wifi, fsevents, basicinfo | ***WIFI FSEVENTS BASICINFO*** |
+| Input image path | C:\sample_images\mojave.E01 | **C:\sample_images\mojave.E01** |
+| Plugins to run | wifi, fsevents, basicinfo | **WIFI FSEVENTS BASICINFO** |
 
 It is best to write the commands out in this same order as shown below.  
 
