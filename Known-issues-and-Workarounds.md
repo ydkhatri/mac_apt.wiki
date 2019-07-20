@@ -17,5 +17,8 @@ If you are using the MOUNTED option to process the local disk on macOS Mojave (1
 and adding **Terminal** to the list of applications allowed.
 You can read more about it [here](http://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/).
 
+# Other Errors
+If you get an error regarding `IntEnum` or `IntFlag`, it means you have the old enum34 module installed. You will need to uninstall it to proceed. ```pip uninstall enum34```
+
 # Plugin Errors
 Plugin related issues are listed here.
