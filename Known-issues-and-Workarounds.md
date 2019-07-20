@@ -16,5 +16,8 @@ You can read more about it [here](http://osxdaily.com/2018/10/09/fix-operation-n
 If you get an error regarding `IntEnum` or `IntFlag`, it means you have the old enum34 module installed. You will need to uninstall it with the following command:  
 ```pip uninstall enum34```
 
+# VC++ Redistributable dependency
+Some of the code has a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
+
 # Plugin Errors
 Plugin related issues are listed here.
