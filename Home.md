@@ -114,15 +114,15 @@ Here is how you can run one or more plugins. Let us assume a few parameters to u
 It is best to write the commands out in this same order as shown below.  
 
 Using code  
-`C:\mac_apt> python.exe mac_apt.py -o C:\output -x -s E01 C:\sample_images\mojave.E01 WIFI FSEVENTS BASICINFO`
+`python.exe mac_apt.py -o C:\output -x -s E01 C:\sample_images\mojave.E01 WIFI FSEVENTS BASICINFO`
 
 Using compiled executable  
-`C:\mac_apt> mac_apt.exe -o C:\output -x -s E01 C:\sample_images\mojave.E01  WIFI FSEVENTS BASICINFO`
+`mac_apt.exe -o C:\output -x -s E01 C:\sample_images\mojave.E01  WIFI FSEVENTS BASICINFO`
 
 The below examples exercise some of the other available options.  
 
 Run all modules over a DD image, with only sqlite output  
-`C:\mac_apt> mac_apt.exe -o C:\output -s DD C:\sample_images\mojave.dd ALL`
+`mac_apt.exe -o C:\output -s DD C:\sample_images\mojave.dd ALL`
 
 Now the same with DEBUG logging for more information (good when investigating bugs)  
-`C:\mac_apt> mac_apt.exe -o C:\output -s -l DEBUG DD C:\sample_images\mojave.dd ALL`
+`mac_apt.exe -o C:\output -s -l DEBUG DD C:\sample_images\mojave.dd ALL`
