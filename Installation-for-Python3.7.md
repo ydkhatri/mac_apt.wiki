@@ -17,7 +17,7 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 .. Incomplete .. To be updated soon ..
 
 `sudo apt update`
-`sudo apt install python3-pip automake`
+`sudo apt install python3-pip`
   
 `pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4`
 
