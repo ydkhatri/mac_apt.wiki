@@ -1,5 +1,5 @@
 The following platforms have been tested - Windows, Linux & macOS.
-The master branch is only python 2.7 compatible, while py3 branch is python 3.7 compatible. py3 installation instructions will be added later.
+### This page is old and only applicable for the python2.7 version of mac_apt (ver 0.3 or below). This does not work for newer versions. Refer the new guide [here](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3.7).
 Standalone compiled binaries are available for Windows and macOS [here](https://github.com/ydkhatri/mac_apt/releases), this guide is only for running mac_apt from source code. 
 
 # Windows
