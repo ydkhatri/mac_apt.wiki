@@ -40,9 +40,13 @@ Thats it! Test this by running
 `python3 mac_apt.py -h`
 
 # macOS (OSX)
-~There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v15.sh**_ from [here](https://drive.google.com/drive/folders/1lIBaEJO3SfANfISWL63fi0It6HuKLkxE?usp=sharing), then run as `./mac_aptInstall-macOS-v15.sh`~
-
-~### Alternatively, if you wish to do this manually, follow the steps below:~
+### Automated installer
+There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v16.sh**_ from [here](https://drive.google.com/drive/folders/1lIBaEJO3SfANfISWL63fi0It6HuKLkxE?usp=sharing), then run with the following commands
+```
+chmod u+x mac_aptInstall-macOS-v16.sh
+/mac_aptInstall-macOS-v16.sh
+```
+### Alternatively, if you wish to do this manually, follow the steps below:
 
 Install [Homebrew](https://brew.sh/). You will need this to install the other components.
 
