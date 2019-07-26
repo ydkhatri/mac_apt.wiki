@@ -13,7 +13,8 @@ The framework does the heavy lifting, parsing of disk/volume image and offers a 
 * XLSX, CSV, Sqlite outputs
 * Analyzed files/artifacts are exported for later review
 * zlib, lzvn, lzfse compressed files are supported!
-* APFS volumes are supported!
+* Native HFS & APFS parser
+* Reads the Spotlight database and Unified Logging (tracev3) files
 
 So far, we've tested this on OSX 10.9 (Mavericks) through 10.14 (Mojave).
 
