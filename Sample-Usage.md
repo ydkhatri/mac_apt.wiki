@@ -81,7 +81,7 @@ Running the -h option will show you the optional and required parameters.
                             com.apple.airport.preferences.plist file
 </details>
 
-# Using plugins
+## Using plugins
 Here is how you can run one or more plugins. Let us assume a few parameters to understand this.
 
 | Parameter | Desired Value/Type | Command |
@@ -94,15 +94,15 @@ Here is how you can run one or more plugins. Let us assume a few parameters to u
 
 It is best to write the commands out in this same order as shown below.  
 
-Using code  
+#### Using code  
 `python.exe mac_apt.py -o C:\output -x -s E01 C:\sample_images\mojave.E01 WIFI FSEVENTS BASICINFO`
 
-Using compiled executable  
+#### Using compiled executable  
 `mac_apt.exe -o C:\output -x -s E01 C:\sample_images\mojave.E01  WIFI FSEVENTS BASICINFO`
 
 The below examples exercise some of the other available options.  
 
-Run all modules over a DD image, with only sqlite output  
+#### Run all plugins over a DD image, with only sqlite output  
 `mac_apt.exe -o C:\output -s DD C:\sample_images\mojave.dd ALL`
 
 Now the same with DEBUG logging for more information (good when investigating bugs)  
