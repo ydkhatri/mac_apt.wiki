@@ -81,6 +81,7 @@ Running the -h option will show you the optional and required parameters.
                             com.apple.airport.preferences.plist file
 </details>
 
+# Using plugins
 Here is how you can run one or more plugins. Let us assume a few parameters to understand this.
 
 | Parameter | Desired Value/Type | Command |
