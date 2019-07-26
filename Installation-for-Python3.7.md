@@ -16,9 +16,36 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 # Linux & Mac
 .. Incomplete .. To be updated soon ..
 
-`sudo apt install python3-pip`
+`sudo apt update`
+`sudo apt install python3-pip automake`
   
 `pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4`
+
+### Build, compile and Install pylzfse (tested on ubuntu 14.04 32bit & 16.04 64bit)
+
+    git clone --recursive https://github.com/ydkhatri/pylzfse
+    cd pylzfse
+    python3 setup.py build
+    sudo python3 setup.py install
+
+### Installing pytsk
+Install pytsk3 version 20170802, the later versions are not fully tested and known to have issues with mac_apt.
+
+`sudo pip3 install pytsk3==20170802`
+
+### Installing pyewf
+
+Install zlib and bzip2 for pyewf
+`sudo apt-get install libbz2-dev zlib1g-dev`
+
+Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]  
+Unzip and compile:
+
+    ./configure --enable-python
+    make
+    sudo make install
+    sudo ldconfig
+
 
 Install pyewf 20140807 from source. Copy pyewf.* to your python3 dir.  sudo make install did not copy to the right location. 
 `cp /usr/local/lib/python3/dist-packages/pyewf* ~/.local/lib/python3.7/site-packages/`
