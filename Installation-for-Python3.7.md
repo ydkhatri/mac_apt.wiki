@@ -41,7 +41,7 @@ Thats it! Test this by running
 
 # macOS (OSX)
 ### Automated installer
-There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v16.sh**_ from [here](https://drive.google.com/drive/folders/1lIBaEJO3SfANfISWL63fi0It6HuKLkxE?usp=sharing), then run with the following commands
+There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v16.sh**_ from [here](https://drive.google.com/uc?export=download&id=1y3v68BfdQ_mUmNmmFR3bqvKglqfMqP7z), then run with the following commands on the Terminal to add execution permission to the file and run it.
 ```
 chmod u+x mac_aptInstall-macOS-v16.sh
 /mac_aptInstall-macOS-v16.sh
