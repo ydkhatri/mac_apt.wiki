@@ -13,26 +13,19 @@ Navigate to the /Libraries_For_Windows folder of the source code. In this folder
 
 Some of the dlls may have a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
 
-# Linux & Mac
-.. Incomplete .. To be updated soon ..
-
+# Linux (tested on ubuntu 19.04 64bit)
 `sudo apt update`  
 `sudo apt install python3-pip libbz2-dev zlib1g-dev`
-  
-`sudo pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4`
 
-### Build, compile and Install pylzfse (tested on ubuntu 19.04 64bit)
+### Install most dependencies  
+`sudo pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227`
+
+### Build, compile and install pylzfse
 
     git clone --recursive https://github.com/ydkhatri/pylzfse
     cd pylzfse
     python3 setup.py build
     sudo python3 setup.py install
-
-### Installing pytsk and pyvmdk
-
-`sudo pip3 install pytsk3==20170802`
-
-`sudo pip3 install libvmdk-python==20181227`
 
 ### Installing pyewf
 
@@ -44,9 +37,12 @@ Unzip and compile:
     sudo python3 setup.py install
 
 
+
 ~Install pyewf 20140807 from source. Copy pyewf.* to your python3 dir.  sudo make install did not copy to the right location. 
 `cp /usr/local/lib/python3/dist-packages/pyewf* ~/.local/lib/python3.7/site-packages/`
 Install pyvmdk from source. Will need to copy files as above.~
 
 
+#macOS (coming soon)
+..Incomplete..
 
