@@ -16,12 +16,12 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 # Linux & Mac
 .. Incomplete .. To be updated soon ..
 
-`sudo apt update`
-`sudo apt install python3-pip`
+`sudo apt update`  
+`sudo apt install python3-pip libbz2-dev zlib1g-dev`
   
-`pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4`
+`sudo pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4`
 
-### Build, compile and Install pylzfse (tested on ubuntu 14.04 32bit & 16.04 64bit)
+### Build, compile and Install pylzfse (tested on ubuntu 19.04 64bit)
 
     git clone --recursive https://github.com/ydkhatri/pylzfse
     cd pylzfse
@@ -35,9 +35,6 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 `sudo pip3 install libvmdk-python==20181227`
 
 ### Installing pyewf
-
-Install zlib and bzip2 for pyewf
-`sudo apt-get install libbz2-dev zlib1g-dev`
 
 Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]  
 Unzip and compile:
