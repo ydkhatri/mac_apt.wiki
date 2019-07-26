@@ -36,7 +36,8 @@ Unzip and compile:
     python3 setup.py build
     sudo python3 setup.py install
 
-
+Thats it! Test this by running  
+`python3 mac_apt.py -h`
 
 ~Install pyewf 20140807 from source. Copy pyewf.* to your python3 dir.  sudo make install did not copy to the right location. 
 `cp /usr/local/lib/python3/dist-packages/pyewf* ~/.local/lib/python3.7/site-packages/`
