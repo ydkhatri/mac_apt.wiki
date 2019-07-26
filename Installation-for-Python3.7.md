@@ -28,10 +28,11 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
     python3 setup.py build
     sudo python3 setup.py install
 
-### Installing pytsk
-Install pytsk3 version 20170802, the later versions are not fully tested and known to have issues with mac_apt.
+### Installing pytsk and pyvmdk
 
 `sudo pip3 install pytsk3==20170802`
+
+`sudo pip3 install libvmdk-python==20181227`
 
 ### Installing pyewf
 
@@ -41,16 +42,14 @@ Install zlib and bzip2 for pyewf
 Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]  
 Unzip and compile:
 
-    ./configure --enable-python
-    make
-    sudo make install
-    sudo ldconfig
+    cd libewf-20140807
+    python3 setup.py build
+    sudo python3 setup.py install
 
 
-Install pyewf 20140807 from source. Copy pyewf.* to your python3 dir.  sudo make install did not copy to the right location. 
+~Install pyewf 20140807 from source. Copy pyewf.* to your python3 dir.  sudo make install did not copy to the right location. 
 `cp /usr/local/lib/python3/dist-packages/pyewf* ~/.local/lib/python3.7/site-packages/`
-
-Install pyvmdk from source. Will need to copy files as above.
+Install pyvmdk from source. Will need to copy files as above.~
 
 
 
