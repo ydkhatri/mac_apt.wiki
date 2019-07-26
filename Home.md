@@ -101,3 +101,4 @@ Running the -h option will show you the optional and required parameters.
         WIFI                Gets wifi network information from the
                             com.apple.airport.preferences.plist file
 
+For usage and examples, see (here)[https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage]
