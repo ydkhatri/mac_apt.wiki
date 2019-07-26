@@ -39,11 +39,70 @@ Unzip and compile:
 Thats it! Test this by running  
 `python3 mac_apt.py -h`
 
-~Install pyewf 20140807 from source. Copy pyewf.* to your python3 dir.  sudo make install did not copy to the right location. 
-`cp /usr/local/lib/python3/dist-packages/pyewf* ~/.local/lib/python3.7/site-packages/`
-Install pyvmdk from source. Will need to copy files as above.~
+# macOS (OSX)
+~There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v15.sh**_ from [here](https://drive.google.com/drive/folders/1lIBaEJO3SfANfISWL63fi0It6HuKLkxE?usp=sharing), then run as `./mac_aptInstall-macOS-v15.sh`
+
+### Alternatively, if you wish to do this manually, follow the steps below:~
+
+Install [Homebrew](https://brew.sh/). You will need this to install the other components.
+
+### Install python3.7, pip & git
+macOS already ships with python 2.7, however it does not come with pip or python dev libraries. It is not recommended to try to alter the installed python framework or upgrade any of the installed packages. There is also the fact that many of these packages are under System Integrity Protection and macOS will not let you alter them! So we install another instance of python using brew, this will automatically get pip and python-devel. Let's also install git with brew.
+
+    brew install python3 git
+
+In order to avoid confusion about python libraries, we will lock down our environment using virtualenv. This way any 
+dependencies we install/upgrade/remove will only affect that instance and nothing else. This will avoid hours of frustration later!
+
+    sudo pip3 install --upgrade virtualenv
+
+Now go to the extracted mac_apt (source code) folder, from here create the virtual environment, we just call it 'env' here.
+
+    cd mac_apt
+    virtualenv --python python3  env
+
+Now activate 'env' with command:
+
+    source env/bin/activate
+
+Your environment is setup and ready for use. When you are done with the rest of the installation and need to go back to the regular shell, type `deactivate`. Run all the commands below in this activated shell only.
+
+### Build, compile and Install pylzfse (tested on High Sierra-10.13)
+
+    git clone --recursive https://github.com/ydkhatri/pylzfse
+    cd pylzfse
+    python setup.py build
+    python setup.py install
+
+### Installing pytsk & pyvmdk
+Install pytsk3 version 20170802, the later versions are not fully tested and known to have issues with mac_apt.
+
+`pip3 install pytsk3==20170802 libvmdk-python==20181227`
+
+You should not need 'sudo' here, as its only writing to our custom environment.
+
+### Installing pyewf
+
+Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]  
+Unzip and compile:
+
+    cd libewf-20140807
+    python setup.py build
+    python setup.py install
+
+### Installing other dependencies
+
+`pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4`
+
+Now that all dependencies are installed, you can run `python mac_apt.py -h` to run the script (-h shows you available options). You can deactivate the virtualenv when done. 
+
+**Note: Every time you need to run the script you have to open a terminal and activate the virtualenv as shown above**
+***
+
+## Possible run-time Errors
+
+### Sqlite
+On Windows, if you have an old installation of Python2.7, you may not have the latest sqlite library. It is recommended to update your version of sqlite3.dll to the latest one, go to: [[https://sqlite.org/download.html]]. Download and copy the sqlite3.dll file to the DLLs folder inside your python installation folder. Replace the old file with new one.
 
 
-# macOS (coming soon)
-..Incomplete..
 
