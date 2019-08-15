@@ -46,7 +46,9 @@ There is an automated install script that will download and install mac_apt and 
 chmod u+x mac_aptInstall-macOS-v16.sh
 ./mac_aptInstall-macOS-v16.sh
 ```
-### Alternatively, if you wish to do this manually, follow the steps below:
+**Note: Every time you need to run the script you have to open a terminal and activate the virtualenv with the command  
+`source env/bin/activate`**
+### Alternatively, if you wish to do install manually, follow the steps below:
 
 Install [Homebrew](https://brew.sh/). You will need this to install the other components.
 
@@ -100,7 +102,8 @@ Unzip and compile:
 
 Now that all dependencies are installed, you can run `python mac_apt.py -h` to run the script (-h shows you available options). You can deactivate the virtualenv when done. 
 
-**Note: Every time you need to run the script you have to open a terminal and activate the virtualenv as shown above**
+**Note: Every time you need to run the script you have to open a terminal and activate the virtualenv with the command  
+`source env/bin/activate`**
 ***
 
 ## Possible run-time Errors
