@@ -1,4 +1,5 @@
-This guide is only for running mac_apt from source code using Python 3.7 (32/64bit). 
+**Standalone compiled binaries are available for Windows and macOS [here](https://github.com/ydkhatri/mac_apt/releases), this guide is only for running mac_apt from source code using Python 3.7 (32/64bit).**  
+
 Use these links to jump to instructions for your OS:  
 [Windows](#Windows), [Linux](#linux-tested-on-ubuntu-1904-64bit), [macOS](#macOS-OSX)  
 
