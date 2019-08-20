@@ -1,7 +1,7 @@
 **Getting Started**  
 - [Introduction](https://github.com/ydkhatri/mac_apt/wiki/)
 - [Sample Usage](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage)
-   - Single Artifact Mode
+   - Artifact Only Mode
 - [Interpreting Output](https://github.com/ydkhatri/mac_apt/wiki/Interpreting-output)  
 - [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3.7)   
 - [Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)
