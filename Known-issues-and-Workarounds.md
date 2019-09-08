@@ -1,5 +1,5 @@
 # Encrypted Disk images
-mac_apt currently does not process encrypted images. For APFS encrypted images, it is recommended to use the [apfs-fuse](https://github.com/sgan81/apfs-fuse) project to mount your encrypted images, then run mac_apt to process it by pointing it to the root folder on the mounted disk (using the MOUNTED option). With apfs-fuse, this is actually called **root** under your mounted folder. It is recommended to run apfs-fuse on a 64bit machine.
+mac_apt currently does not process encrypted images. For APFS encrypted images, it is recommended to use the [apfs-fuse](https://github.com/sgan81/apfs-fuse) project to mount your encrypted images, then run mac_apt to process it by pointing it to the root folder on the mounted disk (using the MOUNTED option). With apfs-fuse, this is actually called **root** under your mounted folder. mac_apt may need to be run with `sudo` in order for it to access system files and protected folders. It is recommended to run apfs-fuse on a 64bit machine.
 
 # MOUNTED (Live) mode
 If using the MOUNTED option, you will need to run mac_apt with `sudo` in order for it to access system files and protected folders.  
