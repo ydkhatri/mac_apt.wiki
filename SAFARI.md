@@ -14,17 +14,17 @@ This plugin supports standalone mode.
 
 | Field Name  | Entry | Notes |
 | ------------- | ------------- | ------------- | 
-| <b>Type</b> | HISTORY  | Search/Browser History |
+| <b>Type</b> | HISTORY  | Browser History |
 |  | GENERAL  | Search results from /Users/{USER}/Library/Preferences folder |
 |  | TOPSITE | Webpages that appear in "Top Site" section when opening a new tab |
-|  | EXTENSION | Extensions downloaded to Safari |
+|  | EXTENSION | Extensions installed to Safari |
 |  | DOWNLOAD | Downloaded files from Safari |
 |  | LASTSESSION | Last Session info |
 | Name_or_Title | -  | The title of the webpage (on the tab)  |
 | URL | -  | The URL of the webpage  |
-| Date | -  | Date/Time accessing the webpage |
+| Date | -  | Date/Time accessing the webpage or otherwise noted under Other_Info for GENERAL type |
 | Other_Info | -  | Other available information for GENERAL, DOWNLOAD, and EXTENSION types|
-| User | -  | Name of the User that accessed the webpage  |
+| User | -  | User's Profile that accessed the webpage  |
 | Source | -  | Source location where the file was retrieved |
 
 
