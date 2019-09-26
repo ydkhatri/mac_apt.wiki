@@ -14,15 +14,15 @@ This plugin does not support standalone mode.
 | Username | Username of User  |
 | Realname | Name of User  |
 | Homedir | Home directory of the User  |
-| UID | User ID  |
-| GID | -  |
-| UUID | -  |
-| CreationDate | -  |
-| DeletedDate | -  |
-| FailedLoginCount | -  |
-| LastLoginTime | -  |
-| PasswordLastSetTime | -  |
-| PasswordHint | -  |
+| UID | Unique ID <br/> UID for non-users accounts is below 500 <br/> UID for created user accounts is above 500 |
+| GID | Group ID  |
+| UUID | Universally Unique Identifier  |
+| CreationDate | Date user was created  |
+| DeletedDate | Date user was deleted (if applicable)  |
+| FailedLoginCount | Count of failed login attempts  |
+| LastLoginTime | Last time the user logged in  |
+| PasswordLastSetTime | Last time the password was set  |
+| PasswordHint | Password hint  |
 | Password | -  |
 | DARWIN_USER_DIR | -  |
 | DARWIN_USER_TEMP_DIR | -  |
