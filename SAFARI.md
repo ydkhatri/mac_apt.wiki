@@ -10,16 +10,24 @@ This plugin supports standalone mode.
 ## Sample Usage
 <pre>$ python mac-apt.py -x -o ~/Case_Output E01 ~/Acquisition.E01 <b>SAFARI</b></pre>
 
-## Output ??
+## Output 
 
-| Field Name  | Notes |
-| ------------- | ------------- |
-| Type | -  |
-| Name_or_Title | -  |
-| URL | -  |
-| Date | -  |
-| Other_Info | -  |
-| User | -  |
-| Source | -  |
+| Field Name  | Entry | Notes |
+| ------------- | ------------- | ------------- | 
+| <b>Type</b> | HISTORY  | Search/Browser History |
+|  | GENERAL  | Search results from /Users/{USER}/Library/Preferences folder |
+|  | TOPSITE | Webpages that appear in "Top Site" section when opening a new tab |
+|  | EXTENSION | Extensions downloaded to Safari |
+|  | DOWNLOAD | Downloaded files from Safari |
+|  | LASTSESSION | Last Session info |
+| Name_or_Title | -  | The title of the webpage (on the tab)  |
+| URL | -  | The URL of the webpage  |
+| Date | -  | Date/Time accessing the webpage |
+| Other_Info | -  | Other available information for GENERAL, DOWNLOAD, and EXTENSION types|
+| User | -  | Name of the User that accessed the webpage  |
+| Source | -  | Source location where the file was retrieved |
+
+
+
 
 [![](https://drive.google.com/uc?export=view&id=1uj5Pw85OG7k43b1lnUb4eaKhSGt5HBOP)](https://drive.google.com/uc?export=view&id=1uj5Pw85OG7k43b1lnUb4eaKhSGt5HBOP)
