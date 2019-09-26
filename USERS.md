@@ -11,10 +11,10 @@ This plugin does not support standalone mode.
 
 | Field Name  | Notes |
 | ------------- | ------------- |
-| Username | -  |
-| Realname | -  |
-| Homedir | -  |
-| UID | -  |
+| Username | Username of User  |
+| Realname | Name of User  |
+| Homedir | Home directory of the User  |
+| UID | User ID  |
 | GID | -  |
 | UUID | -  |
 | CreationDate | -  |
