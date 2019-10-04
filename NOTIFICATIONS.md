@@ -17,15 +17,16 @@ This plugin supports standalone mode.
 
 | Field Name  | Notes |
 | ------------- | ------------- |
-| ID | -  |
-| Date | -  |
-| Shown | -  |
-| Bundle | -  |
-| AppPath | -  |
-| UUID | -  |
-| Title | -  |
-| SubTitle | -  |
-| Message | -  |
-| SourceFilePath | -  |
+| User | User account.  |
+| Date | Date/time (UTC) that the notification was created.  |
+| Shown | ?  |
+| Bundle | Associated com.apple...plist app info.  |
+| AppPath | Path of Application that created a notification.  |
+| UUID | UUID of notification. |
+| Title | Title of the notification.  |
+| SubTitle | Subtitle (if any) to the notification.  |
+| Message | Message content within the notification.  |
+| SourceFilePath | Source path of the db file containing notification information. |
 
-Screenshot needed.
+
+[![](https://drive.google.com/uc?export=view&id=1rFLBBa87LD4iARc5dfVyv_tygkRtJMIH)](https://drive.google.com/uc?export=view&id=1rFLBBa87LD4iARc5dfVyv_tygkRtJMIH)
