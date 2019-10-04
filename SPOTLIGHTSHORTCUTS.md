@@ -9,12 +9,12 @@ This plugin supports standalone mode.
 
 | Field Name  | Notes |
 | ------------- | ------------- |
-| User | -  |
-| UserTyped | -  |
-| DisplayName | -  |
-| LastUsed | -  |
-| URL | -  |
-| Source | -  |
+| User | User account name. |
+| UserTyped | Value that the user entered in search bar to access application.  |
+| DisplayName | Name displayed with the associated application.  |
+| LastUsed | Date/Time the application was last used.  |
+| URL | URL address of the application (in web browser or location on host machine)  |
+| Source | Source file from which Spotlight Shortcut information was retrieved.  |
 
 
 [![](https://drive.google.com/uc?export=view&id=1Hfad9WIcUOoAuuyi1n26JYoC09KOkbhh)](https://drive.google.com/uc?export=view&id=1Hfad9WIcUOoAuuyi1n26JYoC09KOkbhh)
