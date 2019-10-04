@@ -12,20 +12,20 @@ This plugin supports standalone mode.
 
 ## Output 
 
-| Field Name  | Entry | Notes |
-| ------------- | ------------- | ------------- | 
-| <b>Type</b> | HISTORY  | Browser History |
-|  | GENERAL  | Search results from /Users/{USER}/Library/Preferences folder |
-|  | TOPSITE | Webpages that appear in "Top Site" section when opening a new tab |
-|  | EXTENSION | Extensions installed to Safari |
-|  | DOWNLOAD | Downloaded files from Safari |
-|  | LASTSESSION | Last Session info |
-| Name_or_Title | -  | The title of the webpage (on the tab)  |
-| URL | -  | The URL of the webpage  |
-| Date | -  | Date/Time accessing the webpage or otherwise noted under Other_Info for GENERAL type |
-| Other_Info | -  | Other available information for GENERAL, DOWNLOAD, and EXTENSION types|
-| User | -  | User's Profile that accessed the webpage  |
-| Source | -  | Source location where the file was retrieved |
+| Field Name  |  Notes |
+| ------------- | ------------- |
+| <b>Type</b> | <b>HISTORY</b>  : Browser History |
+|  | <b>GENERAL</b>  : Search results from /Users/{USER}/Library/Preferences folder |
+|  | <b>TOPSITE</b> : Webpages that appear in "Top Site" section when opening a new tab |
+|  | <b>EXTENSION</b> : Extensions installed to Safari |
+|  | <b>DOWNLOAD</b> : Downloaded files from Safari |
+|  | <b>LASTSESSION</b> : Last Session info |
+| Name_or_Title  | The title of the webpage (on the tab)  |
+| URL | The URL of the webpage  |
+| Date | Date/Time accessing the webpage or otherwise noted under Other_Info for GENERAL type |
+| Other_Info | Other available information for GENERAL, DOWNLOAD, and EXTENSION types|
+| User  | User's Profile that accessed the webpage  |
+| Source   | Source location where the file was retrieved |
 
 
 
