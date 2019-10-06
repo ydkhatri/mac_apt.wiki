@@ -20,20 +20,20 @@ Note: El Capitan has multiple locations for notes.
 | Field Name  | Notes |
 | ------------- | ------------- |
 | ID | -  |
-| Title | -  |
-| Snippet | -  |
+| Title | Title of Note  |
+| Snippet | Snippet of text inside the note  |
 | Folder | -  |
-| Created | -  |
-| LastModified | -  |
-| Data | -  |
-| AttachmentID | -  |
+| Created | Timestamp of when the note was created  |
+| LastModified | Timestamp of when the note was last modified  |
+| Data | All readable data within the note; includes Title, Snippet, and any other object (such as Attachment)  |
+| AttachmentID | ID string of attachment  |
 | AttachmentPath | -  |
 | AccountDescription | -  |
 | AccountIdentifier  | -  |
 | AccountUsername | -  |
-| Version | -  |
-| User | -  |
-| Source | -  |
+| Version | Version of the Notes Database that the information was found in. For example, El Capitan stores information of its notes in NotesV6.storedata and NoteStore.sqlite, so Version would be "V6" or "NoteStore" |
+| User | User Account the note is stored to  |
+| Source | Source file that the information was retrieved from  |
 
 
 [![](https://drive.google.com/uc?export=view&id=18T6WpjDfyDnFzzne-aXsCPEUNG9EN6El)](https://drive.google.com/uc?export=view&id=18T6WpjDfyDnFzzne-aXsCPEUNG9EN6El)
