@@ -9,7 +9,7 @@ This plugin supports standalone mode.
 
 
 ## Sample Usage
-<pre>$ python mac-apt.py -x -o ~/Case_Output E01 ~/Acquisition.E01 <b>AUTOSTART</b></pre>
+<pre>$ python mac-apt.py -x -o ~/Case_Output E01 ~/Acquisition.E01 <b>BLUETOOTH</b></pre>
 
 ## Output
 
