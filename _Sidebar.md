@@ -11,7 +11,7 @@
 - [AUTOSTART](https://github.com/ydkhatri/mac_apt/wiki/AUTOSTART)
 - [BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
 - [BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
-- BLUETOOTH
+- [BLUETOOTH](https://github.com/ydkhatri/mac_apt/wiki/BLUETOOTH)
 - DOMAINS
 - FSEVENTS
 - IDEVICEBACKUPS
