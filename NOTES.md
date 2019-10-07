@@ -19,19 +19,19 @@ Note: El Capitan has multiple locations for notes.
 
 | Field Name  | Notes |
 | ------------- | ------------- |
-| ID | -  |
-| Title | Title of Note  |
-| Snippet | Snippet of text inside the note  |
-| Folder | -  |
-| Created | Timestamp of when the note was created  |
-| LastModified | Timestamp of when the note was last modified  |
+| ID | Chronological ID assigned to the note  |
+| Title | Title of Note (first line of content)  |
+| Snippet | Text content within the note  |
+| Folder | Folder the note is stored in  |
+| Created | Timestamp of when the note was created <br/>Note: the cell may present the date/time as a string similar to "39:26.9" -- this is a truncated iteration of the time as MM:SS.S -- to view the entire date/time, click on the cell and read the formula bar  |
+| LastModified | Timestamp of when the note was last modified <br/>Note: the cell may present the date/time as a string similar to "39:26.9" -- this is a truncated iteration of the time as MM:SS.S -- to view the entire date/time, click on the cell and read the formula bar |
 | Data | All readable data within the note; includes Title, Snippet, and any other object (such as Attachment)  |
-| AttachmentID | ID string of attachment  |
-| AttachmentPath | -  |
-| AccountDescription | -  |
-| AccountIdentifier  | -  |
+| AttachmentID | ID string of attachment, if applicable  |
+| AttachmentPath | Original name of the attachment (if applicable), from "Media" subfolder to directory of NoteStore.sqlite  |
+| AccountDescription | Which account the note is stored to, from <i>NotesV#.storedata</i>, if applicable; <br/><b>On My Mac</b> : stored locally <br/><b>iCloud</b> : stored on the iCloud <br/><b>None</b> : stored locally (duplicate "note" entry as those stored "On My Mac") |
+| AccountIdentifier  | Account Identifier associated with the note; notes stored locally ("On My Mac") are labeled as "None" for Account Identifier; notes stored on iCloud have an associated Account Identifier  |
 | AccountUsername | -  |
-| Version | Version of the Notes Database that the information was found in. For example, El Capitan stores information of its notes in NotesV6.storedata and NoteStore.sqlite, so Version would be "V6" or "NoteStore" |
+| Version | Version of the Notes Database that the information was found in. <br/>For example, El Capitan stores information of its notes in <i>NotesV6.storedata</i> and <i>NoteStore.sqlite</i>, so <b>Version</b> would be "V6" or "NoteStore", respectively |
 | User | User Account the note is stored to  |
 | Source | Source file that the information was retrieved from  |
 
