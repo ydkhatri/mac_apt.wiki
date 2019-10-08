@@ -12,7 +12,7 @@
 - [BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
 - [BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
 - [BLUETOOTH](https://github.com/ydkhatri/mac_apt/wiki/BLUETOOTH)
-- DOMAINS
+- [DOMAINS](https://github.com/ydkhatri/mac_apt/wiki/DOMAINS)
 - FSEVENTS
 - IDEVICEBACKUPS
 - IDEVICEINFO
