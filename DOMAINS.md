@@ -11,14 +11,14 @@ This plugin supports standalone mode.
 | Field Name  | Notes |
 | ------------- | ------------- |
 | node name | Name/Directory of the Domain |
-| trustaccount | |
-| trustkerberosprincipal | |
-| trusttype | |
-| allow multi-domain | |
-| cache last user logon | |
-| domain | |
-| forest | |
-| trust domain | |
+| trustaccount | Hostname of the Trust Account used to verify security credentials |
+| trustkerberosprincipal | Kerberos server principal name if Kerberos authentication is enabled |
+| trusttype | Type of trust established; authenticated, anonymous, joined|
+| allow multi-domain | (Boolean) Whether or not multi-domain authorization is allowed |
+| cache last user logon | (Boolean) ("*Cache Last User Logon for Offline Operation*") Whether or not Mac user has ability to use his or her Active Directory domain credentials to log on to the Macintosh computer when the computer is not physically connected to the domain as a local machine |
+| domain | Name of the domain |
+| forest | Name of the associated forest |
+| trust domain | Name of the domain associated with the trust |
 | source | Source file from which the Active Directory information was retrieved |
 
 ### DOMAINS
