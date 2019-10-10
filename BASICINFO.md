@@ -6,7 +6,7 @@ This plugin pulls information from various sources depending on the information 
 
 | macOS Version | Path |
 |---------------|------|
-| Mountain Lion, Mavericks, Yosemite, El Capitan, High Sierra | /Library/Preferences/.GlobalPreferences.plist <br/>/Library/Preferences/SystemConfiguration/preferences.plist <br/>/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C/consolidated.db <br/>/System/Library/CoreServices/SystemVersion.plist <br/>/private/etc/localtime<br/>/Library/Preferences/com.apple.loginwindow.plist |
+| Mountain Lion, Mavericks, Yosemite, El Capitan, Sierra, High Sierra, Mojave | /Library/Preferences/.GlobalPreferences.plist <br/>/Library/Preferences/SystemConfiguration/preferences.plist <br/>/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C/consolidated.db <br/>/System/Library/CoreServices/SystemVersion.plist <br/>/private/etc/localtime<br/>/Library/Preferences/com.apple.loginwindow.plist |
 
 
 ## Sample Usage
