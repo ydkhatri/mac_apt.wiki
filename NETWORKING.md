@@ -5,7 +5,7 @@ The NETWORKING plugin gets network interface and DHCP related information. The o
 | Interface | /Library/Preferences/SystemConfiguration/preferences.plist |
 | Connected Interfaces | /Library/Preferences/SystemConfiguration/NetworkInterfaces.plist |
 | IPAddress | /private/var/db/dhcpclient/DUID_IA.plist |
-| DHCP Leases | /private/var/db/dhcpclient/leases/en1-1,ac:7f:3e:f3:87:97
+| DHCP Leases | /private/var/db/dhcpclient/leases/en1-1,_xx:xx:xx:xx:xx:xx_
 
 
 This plugin does not support standalone mode.
