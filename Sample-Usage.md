@@ -107,3 +107,12 @@ The below examples exercise some of the other available options.
 
 Now the same with DEBUG logging for more information (good when investigating bugs)  
 `mac_apt.exe -o C:\output -s -l DEBUG DD C:\sample_images\mojave.dd ALL`
+
+## Using MOUNTED option
+
+### Run mac_apt LIVE (no image) to get artifacts from local machine
+`python.exe mac_apt.py -o ~\output -s -x MOUNTED \ ALL`
+
+### Run mac_apt on another disk mounted to local machine
+`python.exe mac_apt.py -o ~\output -s -x MOUNTED ~\mounted\root\ ALL`  
+Here `~\mounted\root\` is the root of the mounted evidence disk.
