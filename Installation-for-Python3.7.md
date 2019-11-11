@@ -114,5 +114,5 @@ Now that all dependencies are installed, you can run `python mac_apt.py -h` to r
 ### Sqlite
 On Windows, if you have an old installation of Python, you may not have the latest sqlite library. It is recommended to update your version of sqlite3.dll to the latest one, go to: [[https://sqlite.org/download.html]]. Download and copy the sqlite3.dll file to the DLLs folder inside your python installation folder. Replace the old file with new one.
 
-
+For other run-time problems, see [Known-issues-and-Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds).
 
