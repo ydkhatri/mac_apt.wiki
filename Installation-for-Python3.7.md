@@ -9,7 +9,7 @@ Use these links to jump to instructions for your OS:
 Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe** Run the following command
 
 
-`pip install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4 pycryptodomex pyaff4`
+`pip install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4 pycryptodomex pyaff4 pillow`
 
 ### Installing compiled dependencies:
 Navigate to the /Libraries_For_Windows folder of the source code. In this folder navigate to the the **32bit_py37** or **64bit_py37** folder depending on whether you have 32 or 64 bit version of python. (Default installation on windows gets you 32 bit python) There are instructions contained in the Readme.txt file in that folder if you need more guidance. Copy all .pyd files contained in the chosen folder to your **<Python37_install_folder>\Lib\site-packages** folder. 
@@ -21,7 +21,7 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 `sudo apt install python3-pip libbz2-dev zlib1g-dev`
 
 ### Install most dependencies  
-`sudo pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodomex pyaff4`
+`sudo pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodomex pyaff4 pillow`
 
 ### Build, compile and install pylzfse
 
@@ -101,7 +101,7 @@ Unzip and compile:
 
 ### Installing other dependencies
 
-`pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4  pycryptodomex pyaff4`
+`pip3 install biplist tzlocal construct==2.8.10 xlsxwriter plistutils kaitaistruct lz4  pycryptodomex pyaff4 pillow`
 
 Now that all dependencies are installed, you can run `python mac_apt.py -h` to run the script (-h shows you available options). You can deactivate the virtualenv when done. 
 
