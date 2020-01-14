@@ -20,12 +20,13 @@ So far, we've tested this on OSX 10.9 (Mavericks) through 10.14 (Mojave).
 
 ### Running mac_apt
 
-There are 2 main launch scripts
+There are 3 main launch scripts
 
 | Script | When to use? |
 | ------ | --------     |
 | mac_apt.py | Use with full disk/volume images as input |
 | mac_apt_artifact_only.py | Use with individual artifact files as input. This is when you do not have the full image but you have key files like com.apple.airport.preferences.plist to analyze. (Not every plugin supports this!) |
+| mac_apt_mounted_sys_data.py | Use this if you have a macOS 10.15 or higher image mounted. In 10.15, you have two separate volumes for SYSTEM and DATA. This script accepts two mounted paths for SYSTEM and DATA volumes.  |
 
 Running the -h option will show you the optional and required parameters.
 
