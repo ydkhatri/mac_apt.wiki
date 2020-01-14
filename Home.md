@@ -16,7 +16,7 @@ The framework does the heavy lifting, parsing of disk/volume image and offers a 
 * Native HFS & APFS parser
 * Reads the Spotlight database and Unified Logging (tracev3) files
 
-So far, we've tested this on OSX 10.9 (Mavericks) through 10.14 (Mojave).
+So far, we've tested this on macOS 10.9 (Mavericks) through 10.14 (Mojave).
 
 ### Running mac_apt
 
