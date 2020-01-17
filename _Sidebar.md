@@ -29,6 +29,7 @@
 - QUARANTINE
 - [RECENTITEMS](https://github.com/ydkhatri/mac_apt/wiki/RECENTITEMS)
 - [SAFARI](https://github.com/ydkhatri/mac_apt/wiki/SAFARI)
+- SCREENTIME
 - SPOTLIGHT
 - [SPOTLIGHTSHORTCUTS](https://github.com/ydkhatri/mac_apt/wiki/SPOTLIGHTSHORTCUTS)
 - UNIFIEDLOGS
