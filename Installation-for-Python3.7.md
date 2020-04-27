@@ -46,8 +46,8 @@ Thats it! Test this by running
 ### Automated installer
 There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v17.sh**_ from [here](https://drive.google.com/uc?export=download&id=1OwtFMU-dPw3Opo9UIsG3UBblqKG0Sn72), then run the following commands on the Terminal to add execution permission to the file and run it. 
 ```
-chmod u+x mac_aptInstall-macOS-v16.sh
-./mac_aptInstall-macOS-v16.sh
+chmod u+x mac_aptInstall-macOS-v17.sh
+./mac_aptInstall-macOS-v17.sh
 ```
 **Note: Every time you need to run the script you have to open a terminal, browse to the mac_apt folder and activate the virtualenv with the command  
 `source env/bin/activate`**
