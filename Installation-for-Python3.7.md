@@ -111,6 +111,10 @@ Now that all dependencies are installed, you can run `python mac_apt.py -h` to r
 
 ## Possible run-time Errors
 
+### Libewf (pyewf) 
+On Linux/macOS, certain E01 files may not be readable with the installed pyewf library. If you come across an E01 that can't be read correctly, then try this version of libewf: [libewf-experimental-20171104](https://github.com/libyal/libewf/releases/tag/20171104). Follow the same procedure as outlined under _Installing pyewf_ above.  
+For macOS, here is a modified version of the installation script that will install this alternate version of libewf - [mac_aptInstall-macOS-v17a.sh](https://drive.google.com/uc?export=download&id=12gPdm_Uod-f70iH-IsaV8aJisSlAlTFu)
+
 ### Sqlite
 On Windows, if you have an old installation of Python, you may not have the latest sqlite library. It is recommended to update your version of sqlite3.dll to the latest one, go to: [[https://sqlite.org/download.html]]. Download and copy the sqlite3.dll file to the DLLs folder inside your python installation folder. Replace the old file with new one.
 
