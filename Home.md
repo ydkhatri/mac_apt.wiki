@@ -5,7 +5,13 @@ mac_apt is a tool to process Mac computer full disk images (**or live machines**
 mac_apt is a python based framework, which has plugins to process individual artifacts (such as Safari internet history, Network interfaces, Recently used files, Spotlight typed searches..)
 The framework does the heavy lifting, parsing of disk/volume image and offers a unified output interface, which currently supports writing out data as CSV, Sqlite and Excel formats. There is an API which plugins can use to access files and folders within the disk image. mac_apt can work with DD, VMDK, E01 images and DMG files without compression. You can use a mounted image too (with limited support on windows for this feature). We even put in a native HFS & APFS parser with support for lzvn/lzfse compressed files.
 
-#### _New in mac_apt 0.4 - Plugins for spotlight, fsevents, autostart, bluetooth, dockitems, msoffice and unifiedlogs. Support for running directly on VMDK images._
+#### New in mac_apt 0.4
+* Plugins for spotlight, fsevents, autostart, bluetooth, dockitems, msoffice and unifiedlogs
+* Support for running directly on VMDK images
+
+#### New in mac_apt 0.5
+* Plugins for screentime, quicklook, terminalstate, applist, cookies
+* Support for macOS 10.15 (Catalina)'s separated System and Data volumes
 
 ### Notable features:
 * Cross platform (no dependency on pyobjc)
