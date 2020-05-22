@@ -1,4 +1,4 @@
-**This guide is for installing mac_apt (encryption branch) for testing only**  
+**This guide is for installing mac_apt (encryption branch) for testing only. Please follow the instructions in exact order**  
 
 Use these links to jump to instructions for your OS:  
 [Windows](#Windows), [Linux](#linux-tested-on-ubuntu-1904-64bit), [macOS](#macOS-OSX)  
