@@ -1,5 +1,7 @@
 **This guide is for installing mac_apt (encryption branch) for testing only. Please follow the instructions in exact order**  
 
+The url to the **encryption** branch is [https://github.com/ydkhatri/mac_apt/tree/encryption](https://github.com/ydkhatri/mac_apt/tree/encryption). Download it from there. Then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all.
+
 Use these links to jump to instructions for your OS:  
 [Windows](#Windows), [Linux](#linux-tested-on-ubuntu-1904-64bit), [macOS](#macOS-OSX)  
 
@@ -60,7 +62,7 @@ Thats it! Test this by running
 There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v19.sh**_ from [here](https://drive.google.com/uc?export=download&id=1no3aIBtK8XEas8Nkd4O2I339yBnxckPv), then run the following commands on the Terminal to add execution permission to the file and run it. 
 ```
 chmod u+x mac_aptInstall-macOS-v19.sh
-./mac_aptInstall-macOS-v17.sh
+./mac_aptInstall-macOS-v19.sh
 ```
 **Note: Every time you need to run the script you have to open a terminal, browse to the mac_apt folder and activate the virtualenv with the command  
 `source env/bin/activate`**
