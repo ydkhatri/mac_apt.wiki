@@ -13,7 +13,7 @@ Use pip to install these dependencies. On windows, this will be found under your
 
 For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install a custom version that implements some required functionality. Get this from: [https://github.com/ydkhatri/pyaff4/archive/master.zip](https://github.com/ydkhatri/pyaff4/archive/master.zip) It will download as pyaff4-master.zip
 
-Once downloaded, open a command prompt window, browse to your python3.7\Scripts folder, then run `pip install pyaff4-master.zip`. This should install pyaff4.
+Once downloaded, run `pip install pyaff4-master.zip`. This should install pyaff4.
 
 ### Installing compiled dependencies:
 Navigate to the /Libraries_For_Windows folder of the source code. In this folder navigate to the the **32bit_py37** or **64bit_py37** folder depending on whether you have 32 or 64 bit version of python. (Default installation on windows gets you 32 bit python) There are instructions contained in the Readme.txt file in that folder if you need more guidance. Copy all .pyd files contained in the chosen folder to your **<Python37_install_folder>\Lib\site-packages** folder. 
