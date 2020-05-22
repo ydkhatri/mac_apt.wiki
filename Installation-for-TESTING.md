@@ -9,7 +9,7 @@ Use these links to jump to instructions for your OS:
 Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe** Run the following command
 
 
-`pip install biplist tzlocal construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography  pybindgen==0.21.0 pillow`
+`pip install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography  pybindgen==0.21.0 pillow`
 
 For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install this custom version that implements some required functionality.
 
@@ -24,7 +24,7 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 `sudo apt install python3-pip libbz2-dev zlib1g-dev`
 
 ### Install most dependencies  
-`sudo pip3 install biplist tzlocal construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodome cryptography pybindgen==0.21.0 pillow`
+`sudo pip3 install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodome cryptography pybindgen==0.21.0 pillow`
 
 ### Build, compile and install pylzfse
 
@@ -113,7 +113,7 @@ Unzip and compile:
 
 ### Installing other dependencies
 
-`pip install biplist tzlocal construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography 
+`pip install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography 
 pybindgen==0.21.0 pillow`
 
 ### Build, compile and Install pyaff4
