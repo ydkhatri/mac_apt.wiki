@@ -3,7 +3,7 @@
 Use these links to jump to instructions for your OS:  
 [Windows](#Windows), [Linux](#linux-tested-on-ubuntu-1904-64bit), [macOS](#macOS-OSX)  
 
-# Windows
+# Windows (On windows this will only work on python 3.7 due to dll dependencies)
 
 ### Installing code dependencies:
 Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe** Run the following command
@@ -11,8 +11,9 @@ Use pip to install these dependencies. On windows, this will be found under your
 
 `pip install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography  pybindgen==0.21.0 pillow`
 
-For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install this custom version that implements some required functionality.
+For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install a custom version that implements some required functionality. Get this from: [https://github.com/ydkhatri/pyaff4/archive/master.zip](https://github.com/ydkhatri/pyaff4/archive/master.zip) It will download as pyaff4-master.zip
 
+Once downloaded, open a command prompt window, browse to your python3.7\Scripts folder, then run `pip install pyaff4-master.zip`. This should install pyaff4.
 
 ### Installing compiled dependencies:
 Navigate to the /Libraries_For_Windows folder of the source code. In this folder navigate to the the **32bit_py37** or **64bit_py37** folder depending on whether you have 32 or 64 bit version of python. (Default installation on windows gets you 32 bit python) There are instructions contained in the Readme.txt file in that folder if you need more guidance. Copy all .pyd files contained in the chosen folder to your **<Python37_install_folder>\Lib\site-packages** folder. 
