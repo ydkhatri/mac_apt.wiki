@@ -38,12 +38,9 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 
 ### Build, compile and install pyaff4
 
-For pyaff4, uninstall any existing version you have using `sudo pip3 uninstall pyaff4` Then install this custom version that implements some required functionality.
+For pyaff4, uninstall any existing version you have using `sudo pip3 uninstall pyaff4` Then install this custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/encryption/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/encryption/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
 
-    git clone --recursive https://github.com/ydkhatri/pyaff4
-    cd pyaff4
-    python3 setup.py build
-    sudo python3 setup.py install
+Once downloaded, run `pip install pyaff4-0.31-yk.zip`. This should install pyaff4.
 
 ### Installing pyewf
 
