@@ -1,4 +1,4 @@
-**This guide is for installing mac_apt to run from code. Please follow the instructions in exact order**  
+**Standalone compiled binaries are available for Windows and macOS here, this guide is only for running mac_apt from source code using Python 3.7 (32/64bit). The same should work for 3.8 too (Linux & macOS). Please follow the instructions in exact order. **  
 
 Download mac_apt from github, then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all automatically.
 
