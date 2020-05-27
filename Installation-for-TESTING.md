@@ -56,10 +56,10 @@ Thats it! Test this by running
 
 # macOS (OSX)
 ### Automated installer  
-There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v19.sh**_ from [here](https://drive.google.com/uc?export=download&id=1no3aIBtK8XEas8Nkd4O2I339yBnxckPv), then run the following commands on the Terminal to add execution permission to the file and run it. 
+There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v20.sh**_ from [here](https://drive.google.com/uc?export=download&id=1JEYlq_3WX6DgaLgm_LZ6jzPRT4iEg5Ge), then run the following commands on the Terminal to add execution permission to the file and run it. 
 ```
-chmod u+x mac_aptInstall-macOS-v19.sh
-./mac_aptInstall-macOS-v19.sh
+chmod u+x mac_aptInstall-macOS-v20.sh
+./mac_aptInstall-macOS-v20.sh
 ```
 **Note: Every time you need to run the script you have to open a terminal, browse to the mac_apt folder and activate the virtualenv with the command  
 `source env/bin/activate`**
@@ -132,7 +132,7 @@ Now that all dependencies are installed, you can run `python mac_apt.py -h` to r
 
 ### Libewf (pyewf) 
 On Linux/macOS, certain E01 files may not be readable with the installed pyewf library. If you come across an E01 that can't be read correctly, then try this version of libewf: [libewf-experimental-20171104](https://github.com/libyal/libewf/releases/tag/20171104). Follow the same procedure as outlined under _Installing pyewf_ above.  
-For macOS, here is a modified version of the installation script that will install this alternate version of libewf - [mac_aptInstall-macOS-v19a.sh](https://drive.google.com/uc?export=download&id=1WgHbhIZ2PlPwEhg9kFFscHg5pCFOL0db)
+For macOS, here is a modified version of the installation script that will install this alternate version of libewf - [mac_aptInstall-macOS-v20a.sh](https://drive.google.com/uc?export=download&id=1i7M9ZABiX5808W6JHLseH2buCPynT4zt)
 
 
 For other run-time problems, see [Known-issues-and-Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds).
