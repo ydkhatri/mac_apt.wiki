@@ -13,7 +13,7 @@ Use pip to install these dependencies. On windows, this will be found under your
 
 `pip install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography  pybindgen==0.21.0 pillow`
 
-For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install a custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/encryption/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/encryption/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
+For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install a custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
 
 Once downloaded, run `pip install pyaff4-0.31-yk.zip`. This should install pyaff4.
 
@@ -38,9 +38,9 @@ Some of the dlls may have a VC++ dll dependency, so you may need to download and
 
 ### Build, compile and install pyaff4
 
-For pyaff4, uninstall any existing version you have using `sudo pip3 uninstall pyaff4` Then install this custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/encryption/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/encryption/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
+For pyaff4, uninstall any existing version you have using `sudo pip3 uninstall pyaff4` Then install this custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
 
-Once downloaded, run `pip install pyaff4-0.31-yk.zip`. This should install pyaff4.
+Once downloaded, run `sudo pip3 install pyaff4-0.31-yk.zip`. This should install pyaff4.
 
 ### Installing pyewf
 
@@ -118,10 +118,9 @@ pybindgen==0.21.0 pillow`
 
 ### Build, compile and Install pyaff4
 
-    git clone --recursive https://github.com/ydkhatri/pyaff4
-    cd pyaff4
-    python setup.py build
-    python setup.py install
+For pyaff4, install this custom version that implements some required functionality: [https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
+
+Once downloaded, run `pip install pyaff4-0.31-yk.zip`. This should install pyaff4.
 
 Now that all dependencies are installed, you can run `python mac_apt.py -h` to run the script (-h shows you available options). You can deactivate the virtualenv when done. 
 
