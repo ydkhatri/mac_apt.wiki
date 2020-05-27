@@ -1,4 +1,4 @@
-**This guide is for installing mac_apt (encryption branch) for testing only. Please follow the instructions in exact order**  
+**This guide is for installing mac_apt to run from code. Please follow the instructions in exact order**  
 
 The url to the **encryption** branch is [https://github.com/ydkhatri/mac_apt/tree/encryption](https://github.com/ydkhatri/mac_apt/tree/encryption). Download it from there. Then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all.
 
