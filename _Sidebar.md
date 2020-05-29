@@ -4,8 +4,8 @@
    - Artifact Only Mode
    - Mounted System Data Mode
 - [Interpreting Output](https://github.com/ydkhatri/mac_apt/wiki/Interpreting-output)  
-- ~~[Installation (old)](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3.7)~~   
-- [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-TESTING)  
+- [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3.7)   
+- ~~[Installation (old)](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-TESTING)~~  
 - [Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)
    -  [Plugin Issues](https://github.com/ydkhatri/mac_apt/wiki/Plugin-Issues)  
 
