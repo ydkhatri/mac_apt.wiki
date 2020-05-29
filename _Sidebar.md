@@ -10,7 +10,6 @@
 
 **Plugins**
 - [AUTOSTART](https://github.com/ydkhatri/mac_apt/wiki/AUTOSTART)
-- [BASHSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/BASHSESSIONS)
 - [BASICINFO](https://github.com/ydkhatri/mac_apt/wiki/BASICINFO)
 - [BLUETOOTH](https://github.com/ydkhatri/mac_apt/wiki/BLUETOOTH)
 - [DOMAINS](https://github.com/ydkhatri/mac_apt/wiki/DOMAINS)
@@ -32,6 +31,8 @@
 - SCREENTIME
 - SPOTLIGHT
 - [SPOTLIGHTSHORTCUTS](https://github.com/ydkhatri/mac_apt/wiki/SPOTLIGHTSHORTCUTS)
+- TERMINALSTATE  
+- [TERMSESSIONS](https://github.com/ydkhatri/mac_apt/wiki/TERMSESSIONS)
 - UNIFIEDLOGS
 - [USERS](https://github.com/ydkhatri/mac_apt/wiki/USERS)
 - [WIFI](https://github.com/ydkhatri/mac_apt/wiki/WIFI)
