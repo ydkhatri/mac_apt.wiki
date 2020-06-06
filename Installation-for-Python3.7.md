@@ -3,7 +3,7 @@
 Download mac_apt from github, then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all automatically.
 
 Use these links to jump to instructions for your OS:  
-[Windows](#Windows), [Linux & Windows Subsystem for Linux](#Linux-and-Windows-Subsystem-for-Linux), [macOS](#macOS-OSX)  
+[Windows](#windows-on-windows-this-will-only-work-on-python-37-due-to-dll-dependencies), [Linux & Windows Subsystem for Linux](#linux-and-windows-subsystem-for-linux-bashexe-tested-on-ubuntuwin10), [macOS](#macos-osx)  
 
 # Windows (On windows this will only work on python 3.7 due to dll dependencies)
 
@@ -23,37 +23,63 @@ Navigate to the /Libraries_For_Windows folder of the source code. In this folder
 Some of the dlls may have a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
 
 # Linux and Windows Subsystem for Linux (Bash.exe tested on Ubuntu/Win10)
-`sudo apt update`  
-`sudo apt install python3-pip libbz2-dev zlib1g-dev`
+If you enable **Windows Subsystem for Linux** and then install Ubuntu from the Microsoft Store, you can use the same steps shown below (which also work on normal Ubuntu Linux). On windows, start by invoking **bash.exe**. On Linux, start a Terminal window.  
 
-### Install most dependencies  
-`sudo pip3 install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodome cryptography pybindgen==0.21.0 pillow`
+`sudo apt update`  
+`sudo apt install python3-pip libbz2-dev zlib1g-dev`  
+
+### Setting up a virtual environment  
+
+```
+sudo pip3 install virtualenv
+virtualenv env
+source env/bin/activate
+```
+### Download mac_apt
+    git clone https://github.com/ydkhatri/mac_apt
 
 ### Build, compile and install pylzfse
 
     git clone --recursive https://github.com/ydkhatri/pylzfse
     cd pylzfse
-    python3 setup.py build
-    sudo python3 setup.py install
+    python setup.py build
+    python setup.py install
+    cd ..
 
 ### Build, compile and install pyaff4
 
-For pyaff4, uninstall any existing version you have using `sudo pip3 uninstall pyaff4` Then install this custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
+For pyaff4, if you have an existing version, you may need to uninstall it using `sudo pip3 uninstall pyaff4`. Now install this custom version that implements some required functionality.
 
-Once downloaded, run `sudo pip3 install pyaff4-0.31-yk.zip`. This should install pyaff4.
+`pip3 install mac_apt/other_dependencies/pyaff4-0.31-yk.zip`  This should install pyaff4.
 
 ### Installing pyewf
 
-Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]  
-Unzip and compile:
+Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]. Or use wget to download and unzip
+
+    wget https://github.com/libyal/libewf-legacy/releases/download/20140808/libewf-20140808.tar.gz
+    tar xzf https://github.com/libyal/libewf-legacy/releases/download/20140808/libewf-20140808.tar.gz
+
+Then compile:
 
     cd libewf-20140807
-    python3 setup.py build
-    sudo python3 setup.py install
+    python setup.py build
+    python setup.py install
+    cd ..
+
+### Install other dependencies  
+`pip3 install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodome cryptography pybindgen==0.21.0 pillow`
 
 Thats it! Test this by running  
-`python3 mac_apt.py -h`
+  
+    cd mac_apt
+    python mac_apt.py -h
 
+You can deactivate the virtualenv when done with a simple `deactivate` command. 
+
+**Note: Every time you need to run the script you have to open a terminal, browse to the mac_apt folder and activate the virtualenv with the command  
+`source env/bin/activate`**
+
+***
 # macOS (OSX)
 ### Automated installer  
 There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_aptInstall-macOS-v20.sh**_ from [here](https://drive.google.com/uc?export=download&id=1JEYlq_3WX6DgaLgm_LZ6jzPRT4iEg5Ge), then run the following commands on the Terminal to add execution permission to the file and run it. 
