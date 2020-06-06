@@ -3,7 +3,7 @@
 Download mac_apt from github, then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all automatically.
 
 Use these links to jump to instructions for your OS:  
-[Windows](#Windows), [Linux & Windows Subsystem for Linux](#linux), [macOS](#macOS-OSX)  
+[Windows](#Windows), [Linux & Windows Subsystem for Linux](#Linux-and-Windows-Subsystem-for-Linux), [macOS](#macOS-OSX)  
 
 # Windows (On windows this will only work on python 3.7 due to dll dependencies)
 
