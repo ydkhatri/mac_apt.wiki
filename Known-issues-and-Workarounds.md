@@ -10,7 +10,7 @@ and adding **Terminal** to the list of applications allowed.
 You can read more about it [here](http://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/).
 
 # Other Errors
-If you are getting a lot of plist read errors and the input file is an E01 type, it is possible that the underlying libewf library is not working properly to read the E01 format. Try using a different version of libewf in linux or macOS. Refer to the [installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3.7) document.
+If you are getting a lot of plist read errors and the input file is an E01 type, it is possible that the underlying libewf library is not working properly to read the E01 format. Try using a different version of libewf in linux or macOS or linux subsystem (in windows). Refer to the [installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3.7) document.
 
 # VC++ Redistributable dependency
 Some of the code has a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
