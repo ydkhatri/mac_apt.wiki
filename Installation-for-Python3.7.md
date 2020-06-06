@@ -46,7 +46,7 @@ source env/bin/activate
     python setup.py install
     cd ..
 
-### Build, compile and install pyaff4
+### Installing pyaff4
 
 For pyaff4, if you have an existing version, you may need to uninstall it using `sudo pip3 uninstall pyaff4`. Now install this custom version that implements some required functionality.
 
@@ -54,12 +54,12 @@ For pyaff4, if you have an existing version, you may need to uninstall it using 
 
 ### Installing pyewf
 
-Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]. Or use wget to download and unzip
+Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]. Or use wget to download, then tar to unzip.
 
     wget https://github.com/libyal/libewf-legacy/releases/download/20140808/libewf-20140808.tar.gz
     tar xzf https://github.com/libyal/libewf-legacy/releases/download/20140808/libewf-20140808.tar.gz
 
-Then compile:
+Then compile and install:
 
     cd libewf-20140807
     python setup.py build
