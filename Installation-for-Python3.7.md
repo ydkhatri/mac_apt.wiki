@@ -3,7 +3,7 @@
 Download mac_apt from github, then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all automatically.
 
 Use these links to jump to instructions for your OS:  
-[Windows](#Windows), [Linux](#linux-tested-on-ubuntu-1904-64bit), [macOS](#macOS-OSX)  
+[Windows](#Windows), [Linux & Windows Subsystem for Linux](#linux), [macOS](#macOS-OSX)  
 
 # Windows (On windows this will only work on python 3.7 due to dll dependencies)
 
@@ -22,7 +22,7 @@ Navigate to the /Libraries_For_Windows folder of the source code. In this folder
 
 Some of the dlls may have a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
 
-# Linux (tested on ubuntu 19.04 64bit)
+# Linux and Windows Subsystem for Linux (Bash.exe tested on Ubuntu/Win10)
 `sudo apt update`  
 `sudo apt install python3-pip libbz2-dev zlib1g-dev`
 
