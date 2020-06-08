@@ -76,7 +76,7 @@ Thats it! Test this by running
 
 You can deactivate the virtualenv when done with a simple `deactivate` command. 
 
-**Note: Every time you need to run the script you have to open a terminal, browse to the mac_apt folder and activate the virtualenv with the command  
+**Note: Every time you need to run the script you have to open a terminal, browse to the installation folder and activate the virtualenv with the command  
 `source env/bin/activate`**
 
 ***
