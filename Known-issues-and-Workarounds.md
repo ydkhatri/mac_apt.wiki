@@ -1,5 +1,6 @@
 # MOUNTED (Live) mode
 If using the MOUNTED option, you will need to run mac_apt with `sudo` in order for it to access system files and protected folders.  
+`sudo python mac_apt.py -x MOUNTED / FAST`  
 
 # MOUNTED (Live) volumes on Mojave (10.14) and above
 If you are using the MOUNTED option to process the local disk on macOS Mojave (10.14.x), then in addition to running as `sudo`, you also have to provide **Terminal** full access to your disk by going to   
