@@ -30,7 +30,8 @@ The excel report contains a single tab for Disk information and then one (or mor
 
 <hr>
 
-### Database Output
+### Sqlite (Database) Output  
+_If you aren't familiar with sqlite databases, consider using [DB Browser for SQLite](https://sqlitebrowser.org/) to view the output file mac_apt.db._  
 The sqlite database report contains a single table for Disk information and then one (or more) table for each plugin run (if the plugin has data to show).
 ![](https://drive.google.com/uc?export=view&id=1QAfNtI4KdmlQ0wWynpcv7iCb_D0MTMmm)
 
