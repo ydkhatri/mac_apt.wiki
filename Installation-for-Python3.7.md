@@ -11,7 +11,7 @@ Use these links to jump to instructions for your OS:
 Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe** Run the following command
 
 
-`pip install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography  pybindgen==0.21.0 pillow`
+`pip install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography  pybindgen==0.21.0 pillow pyliblzfse`
 
 For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install a custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
 
@@ -38,10 +38,10 @@ source env/bin/activate
 ### Download mac_apt
     git clone https://github.com/ydkhatri/mac_apt
 
-### Build, compile and install pylzfse
+### Build, compile and install pyliblzfse
 
-    git clone --recursive https://github.com/ydkhatri/pylzfse
-    cd pylzfse
+    git clone --recursive https://github.com/ydkhatri/pyliblzfse
+    cd pyliblzfse
     python setup.py build
     python setup.py install
     cd ..
@@ -114,13 +114,6 @@ Now activate 'env' with command:
 
 Your environment is setup and ready for use. When you are done with the rest of the installation and need to go back to the regular shell, type `deactivate`. Run all the commands below in this activated shell only.
 
-### Build, compile and Install pylzfse (tested on High Sierra-10.13)
-
-    git clone --recursive https://github.com/ydkhatri/pylzfse
-    cd pylzfse
-    python setup.py build
-    python setup.py install
-
 ### Installing pytsk & pyvmdk
 Install pytsk3 version 20170802, the later versions are not fully tested and known to have issues with mac_apt.
 
@@ -140,7 +133,7 @@ Unzip and compile:
 ### Installing other dependencies
 
 `pip install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography 
-pybindgen==0.21.0 pillow`
+pybindgen==0.21.0 pillow pyliblzfse`
 
 ### Build, compile and Install pyaff4
 
