@@ -141,7 +141,7 @@ For pyaff4, install this custom version that implements some required functional
 
 Once downloaded, run `pip install pyaff4-0.31-yk.zip`. This should install pyaff4.
 
-Now that all dependencies are installed, you can run `python mac_apt.py -h` to run the script (-h shows you available options). You can deactivate the virtualenv when done. 
+Now that all dependencies are installed, you can run `python mac_apt.py -h` to run the script (-h shows you available options). You can `deactivate` the virtualenv when done. 
 
 **Note: Every time you need to run the script you have to open a terminal, browse to the mac_apt folder and activate the virtualenv with the command  
 `source env/bin/activate`**
