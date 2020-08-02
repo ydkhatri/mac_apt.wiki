@@ -106,10 +106,10 @@ The following plugins are available:
 </details>
 
 ## Most common use case
-`python mac_apt.py -o C:\output_folder AFF4  C:\evidence\mac.aff4 FAST`
-The above example will run almost all plugins on the evidence file of type *AFF4* located at *C:\evidence\mac.aff4* with output going to *C:\output_folder*. You get sqlite output by default, and can specify additional output types like excel or csv if needed (see below).
+`python mac_apt.py -o C:\output_folder AFF4  C:\evidence\mac.aff4 FAST`  
+The above example will run almost all plugins on the evidence file of type **AFF4** located at **C:\evidence\mac.aff4** with output going to **C:\output_folder**. You get sqlite output by default, and can specify additional output types like excel or csv if needed (see below).
 
-## More use cases
+## More use cases (and parameters explained)
 Here is how you can run one or more plugins. Let us assume a few parameters to understand this. 
 
 | Parameter | Desired Value/Type | Command |
