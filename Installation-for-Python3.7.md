@@ -38,13 +38,6 @@ source env/bin/activate
 ### Download mac_apt
     git clone https://github.com/ydkhatri/mac_apt
 
-### Build, compile and install pyliblzfse
-
-    git clone --recursive https://github.com/ydkhatri/pyliblzfse
-    cd pyliblzfse
-    python setup.py build
-    python setup.py install
-    cd ..
 
 ### Installing pyaff4
 
@@ -67,7 +60,7 @@ Then compile and install:
     cd ..
 
 ### Install other dependencies  
-`pip3 install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodome cryptography pybindgen==0.21.0 pillow`
+`pip3 install biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodome cryptography pybindgen==0.21.0 pillow pyliblzfse`
 
 Thats it! Test this by running  
   
