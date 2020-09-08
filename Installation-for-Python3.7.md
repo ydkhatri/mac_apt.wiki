@@ -50,7 +50,7 @@ For pyaff4, if you have an existing version, you may need to uninstall it using 
 Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/releases]]. Or use wget to download, then tar to unzip.
 
     wget https://github.com/libyal/libewf-legacy/releases/download/20140808/libewf-20140808.tar.gz
-    tar xzf https://github.com/libyal/libewf-legacy/releases/download/20140808/libewf-20140808.tar.gz
+    tar xzf libewf-20140808.tar.gz
 
 Then compile and install:
 
