@@ -37,38 +37,49 @@ There are 3 main launch scripts
 Running the -h option will show you the optional and required parameters.
 
     C:\Users\khatri>python c:\mac_apt\mac_apt.py -h
-    usage: mac_apt.exe [-h] [-o OUTPUT_PATH] [-x] [-c] [-s] [-l LOG_LEVEL] [-u]
-                       input_type input_path plugin [plugin ...]
+    usage: mac_apt.py [-h] [-o OUTPUT_PATH] [-x] [-c] [-l LOG_LEVEL] [-p PASSWORD]
+                      [-d]
+                      input_type input_path plugin [plugin ...]
 
     mac_apt is a framework to process forensic artifacts on a Mac OSX system
-    You are running macOS Artifact Parsing Tool version 0.4
+    You are running macOS Artifact Parsing Tool version 0.7.dev
+
+    Note: The default output is now sqlite, no need to specify it now
 
     positional arguments:
-      input_type            Specify Input type as either E01, DD, VMDK or MOUNTED
+      input_type            Specify Input type as either E01, DD, DMG, VMDK, AFF4 or MOUNTED
       input_path            Path to OSX image/volume
-      plugin                Plugins to run (space separated). 'ALL' will process every available plugin
+      plugin                Plugins to run (space separated). FAST will run most plugins
 
     optional arguments:
       -h, --help            show this help message and exit
       -o OUTPUT_PATH, --output_path OUTPUT_PATH
                             Path where output files will be created
-      -x, --xlsx            Save output in excel spreadsheet(s)
-      -c, --csv             Save output as CSV files (Default option if no output type selected)
-      -s, --sqlite          Save output in an sqlite database
+      -x, --xlsx            Save output in Excel spreadsheet
+      -c, --csv             Save output as CSV files
       -l LOG_LEVEL, --log_level LOG_LEVEL
                             Log levels: INFO, DEBUG, WARNING, ERROR, CRITICAL (Default is INFO)
-      -u, --use_tsk         Use sleuthkit instead of native HFS+ parser (This is slower!)
+      -p PASSWORD, --password PASSWORD
+                            Personal Recovery Key(PRK) or Password for any user (for decrypting encrypted volume). PRK must be exactly how it was shown to you
+      -d, --dont_decrypt    Don't decrypt as image is already decrypted!
 
-    The following plugins are available:
-        ALL                 Processes all plugins
+    The following 37 plugins are available:
+        APPLIST             Reads apps & printers installed and/or available for
+                            each user from appList.dat
+        ARD                 Reads ARD (Apple Remote Desktop) cached databases about
+                            app usage
         AUTOSTART           Retrieves persistent and auto-start programs, daemons,
                             services
-        BASHSESSIONS        Reads bash (Terminal) sessions & history for every user
         BASICINFO           Gets basic machine and OS configuration like SN,
                             timezone, computer name, last logged in user, FS info,
                             etc..
         BLUETOOTH           Parses System Bluetooth Artifacts
+        CHROME              Read Chrome History, Top Sites, Downloads, Tabs/Sessions
+                            and Extension info
+        COOKIES             Reads .binarycookies, .cookies files and HSTS.plist for
+                            each user
         DOCKITEMS           Reads the Dock plist for every user
+        DOCUMENTREVISIONS   Reads DocumentRevisions database
         DOMAINS             Get information about ActiveDirectory Domain(s) that
                             this mac is connected to
         FSEVENTS            Reads file system event logs (from .fseventsd)
@@ -93,19 +104,31 @@ Running the -h option will show you the optional and required parameters.
                             files/commands sent to a printer
         QUARANTINE          Reads Quarantine V2 databases, and GateKeeper
                             .LastGKReject file
+        QUICKLOOK           Parses QuickLook Thumbnail Cache data
         RECENTITEMS         Gets recently accessed Servers, Documents, Hosts,
                             Volumes & Applications from .plist and .sfl files. Also
                             gets recent searches and places for each user
         SAFARI              Gets internet history, downloaded file information,
                             cookies and more from Safari caches
-        SPOTLIGHT           Reads spotlight indexes on volume
+        SAVEDSTATE          Gets window titles from Saved Application State info
+        SCREENTIME          Parses application Screen Time data
+        SPOTLIGHT           Reads spotlight indexes (user, volume, iOS)
         SPOTLIGHTSHORTCUTS  Gets user typed data in the spotlight bar, used to
                             launch applications and documents
+        SUDOLASTRUN         Gets last time sudo was used and a few other times
+                            earlier (if available)
+        TERMINALSTATE       Reads Terminal saved state files which includes full
+                            text content of terminal windows
+        TERMSESSIONS        Reads Terminal (bash & zsh) sessions & history for every
+                            user
         UNIFIEDLOGS         Reads macOS unified logging logs from .tracev3 files
         USERS               Gets local and domain user information like name, UID,
                             UUID, GID, homedir & Darwin paths. Also extracts auto-
                             login stored passwords and deleted user info
         WIFI                Gets wifi network information from the
                             com.apple.airport.preferences.plist file
+        ----------------------------------------------------------------------------
+        FAST                Runs all plugins except IDEVICEBACKUPS, SPOTLIGHT, UNIFIEDLOGS
+        ALL                 Runs all plugins
 
 For usage and examples, see [here](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage)
