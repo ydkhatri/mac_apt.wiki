@@ -11,6 +11,12 @@ and adding **Terminal** to the list of applications allowed.
 You can read more about it [here](http://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/).
 
 # Other Errors
+## VMDK related
+```MAIN-ERROR-Failed to load image. Error Details are: Unable to locate all extent data files.```  
+This may happen if you renamed your vmdk file. If you did, revert to original name and try again. If that does not resolve the issue, there might be a problem with your vmdk file.
+
+## E01 errors
+
 If you are getting a lot of plist read errors and the input file is an E01 type, it is possible that the underlying libewf library is not working properly to read the E01 format. Try using a different version of libewf in linux or macOS or linux subsystem (in windows). Refer to the [installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3.7) document.
 
 # VC++ Redistributable dependency
