@@ -1,11 +1,11 @@
-**Standalone compiled binaries are available for Windows and macOS here, this guide is only for running mac_apt from source code using Python 3.7 (32/64bit). The same should work for 3.8 or later too (Linux & macOS). Please follow the instructions in exact order.**  
+**Standalone compiled binaries are available for Windows (under Releases), this guide is only for running mac_apt from source code. Please follow the instructions in exact order.**  
 
 Download mac_apt from github, then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all automatically.
 
 Use these links to jump to instructions for your OS:  
-[Windows](#windows-on-windows-this-will-only-work-on-python-37-due-to-dll-dependencies), [Linux & Windows Subsystem for Linux](#linux-and-windows-subsystem-for-linux-bashexe-tested-on-ubuntuwin10), [macOS](#macos-osx)  
+[Windows](#windows), [Linux & Windows Subsystem for Linux](#linux-and-windows-subsystem-for-linux-bashexe-tested-on-ubuntuwin10), [macOS](#macos-osx)  
 
-# Windows (On windows this will only work on python 3.7 due to dll dependencies)
+# Windows 
 
 ### Installing code dependencies:
 Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe** Run the following command
@@ -18,7 +18,7 @@ For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4`
 Once downloaded, run `pip install pyaff4-0.31-yk.zip`. This should install pyaff4.
 
 ### Installing compiled dependencies:
-Navigate to the /Libraries_For_Windows folder of the source code. In this folder navigate to the the **32bit_py37** or **64bit_py37** folder depending on whether you have 32 or 64 bit version of python. (Default installation on windows gets you 32 bit python) There are instructions contained in the Readme.txt file in that folder if you need more guidance. Copy all .pyd files contained in the chosen folder to your **<Python37_install_folder>\Lib\site-packages** folder. 
+Navigate to the /Libraries_For_Windows folder of the source code. Choose one of the folders listed there, depending on your version of python (3.7/3.8) and platform (32/64). The folder names end with either 37 or 38 indicating version 3.7 or 3.8 of python. So for example if you are running the 32 bit version of python 3.7 (Default installation on windows gets you 32 bit python), then choose the folder **32bit_py37**. Copy all .pyd files contained in the chosen folder to your **<Python37_install_folder>\Lib\site-packages** folder. There are instructions contained in the Readme.txt file in that folder if you need more guidance. 
 
 Some of the dlls may have a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
 
