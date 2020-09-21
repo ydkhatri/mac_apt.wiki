@@ -3,15 +3,16 @@
 mac_apt is a tool to process Mac computer full disk images (**or live machines**) and extract data/metadata useful for forensic investigation. It is designed to be cross-platform and uses python libraries that work across mac, linux and windows. 
 
 mac_apt is a python based framework, which has plugins to process individual artifacts (such as Safari internet history, Network interfaces, Recently used files, Spotlight typed searches..)
-The framework does the heavy lifting, parsing of disk/volume image and offers a unified output interface, which currently supports writing out data as CSV, Sqlite and Excel formats. There is an API which plugins can use to access files and folders within the disk image. mac_apt can work with DD, VMDK, E01 images and DMG files without compression. You can use a mounted image too. We even put in a native HFS & APFS parser with support for lzvn/lzfse compressed files.
-
-#### New in mac_apt 0.4
-* Plugins for spotlight, fsevents, autostart, bluetooth, dockitems, msoffice and unifiedlogs
-* Support for running directly on VMDK images
+The framework does the heavy lifting, parsing of disk/volume image and offers a unified output interface, which currently supports writing out data as CSV, Sqlite and Excel formats. There is an API which plugins can use to access files and folders within the disk image. mac_apt can work with DD, VMDK, AFF4, E01 images and DMG files. You can use a mounted image too. We even put in a native HFS & APFS parser with support for lzvn/lzfse compressed files.
 
 #### New in mac_apt 0.5
 * Plugins for screentime, quicklook, terminalstate, applist, cookies
 * Support for macOS 10.15 (Catalina)'s separated System and Data volumes
+
+#### New in mac_apt 0.5
+* APFS encryption support added, encrypted volumes can be processed by providing password/recovery-key
+* FAST mode
+* Support for Maquisition created T2 AFF4 images (finally!)
 
 ### Notable features:
 * Cross platform (no dependency on pyobjc)
