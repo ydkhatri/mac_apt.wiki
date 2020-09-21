@@ -9,7 +9,7 @@ The framework does the heavy lifting, parsing of disk/volume image and offers a 
 * Plugins for screentime, quicklook, terminalstate, applist, cookies
 * Support for macOS 10.15 (Catalina)'s separated System and Data volumes
 
-#### New in mac_apt 0.5
+#### New in mac_apt 0.6
 * APFS encryption support added, encrypted volumes can be processed by providing password/recovery-key
 * FAST mode
 * Support for Maquisition created T2 AFF4 images (finally!)
