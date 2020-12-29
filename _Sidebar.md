@@ -1,6 +1,7 @@
 **Getting Started**  
 - [Introduction](https://github.com/ydkhatri/mac_apt/wiki/)
 - [Sample Usage](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage)
+   - [ios_apt](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage-ios_apt)  
    - Artifact Only Mode
    - Mounted System Data Mode
 - [Interpreting Output](https://github.com/ydkhatri/mac_apt/wiki/Interpreting-output)  
