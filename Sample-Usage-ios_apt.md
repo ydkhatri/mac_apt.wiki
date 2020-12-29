@@ -9,7 +9,7 @@ usage: ios_apt.py [-h] [-i INPUT_PATH] [-o OUTPUT_PATH] [-x] [-c]
                   [-l LOG_LEVEL]
                   plugin [plugin ...]
 
-ios_apt is a framework to process forensic artifacts on a mounted iOS full file system image
+ios_apt is a framework to process forensic artifacts on an iOS full file system extraction.
 You are running iOS Artifact Parsing Tool version 0.9.dev
 
 positional arguments:
@@ -54,7 +54,7 @@ The following 12 plugins are available:
 
 ## Most common use case
 `python ios_apt.py -i C:\ipadOS_FFS -o C:\output_folder ALL`  
-The above example will run all plugins on the full file system extracted/mounted at **C:\ipadOS_FFS** with output going to **C:\output_folder**. You get sqlite output by default, and can specify additional output types like excel or csv if needed (see below).
+The above example will run all plugins on the full file system extraction located at **C:\ipadOS_FFS** with output going to **C:\output_folder**. You get sqlite output by default, and can specify additional output types like excel or csv if needed (see below).
 
 ## More use cases (and parameters explained)
 Here is how you can run one or more plugins. Let us assume a few parameters to understand this. 
