@@ -1,4 +1,4 @@
-There are 3 main launch scripts
+There are 3 main mac_apt launch scripts.
 
 | Script | When to use? |
 | ------ | --------     |
