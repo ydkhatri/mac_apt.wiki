@@ -1,4 +1,4 @@
-There are 3 main mac_apt launch scripts.
+There are 3 main mac_apt launch scripts. For ios_apt click [here](https://github.com/ydkhatri/mac_apt/wiki/Sample-usage-ios_apt).
 
 | Script | When to use? |
 | ------ | --------     |
