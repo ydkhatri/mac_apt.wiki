@@ -1,39 +1,13 @@
-# mac_apt - macOS Artifact Parsing Tool
+## Running mac_apt
 
-mac_apt is a tool to process Mac computer full disk images (**or live machines**) and extract data/metadata useful for forensic investigation. It is designed to be cross-platform and uses python libraries that work across mac, linux and windows. 
-
-mac_apt is a python based framework, which has plugins to process individual artifacts (such as Safari internet history, Network interfaces, Recently used files, Spotlight typed searches..)
-The framework does the heavy lifting, parsing of disk/volume image and offers a unified output interface, which currently supports writing out data as CSV, Sqlite and Excel formats. There is an API which plugins can use to access files and folders within the disk image. mac_apt can work with DD, VMDK, AFF4, E01 images and DMG files. You can use a mounted image too. We even put in a native HFS & APFS parser with support for lzvn/lzfse compressed files.
-
-#### New in mac_apt 0.5
-* Plugins for screentime, quicklook, terminalstate, applist, cookies
-* Support for macOS 10.15 (Catalina)'s separated System and Data volumes
-
-#### New in mac_apt 0.6
-* APFS encryption support added, encrypted volumes can be processed by providing password/recovery-key
-* FAST mode
-* Support for Maquisition created T2 AFF4 images (finally!)
-
-### Notable features:
-* Cross platform (no dependency on pyobjc)
-* Works on E01, DD, split-DD, VMDK, DMG (no compression) & mounted images
-* XLSX, CSV, Sqlite outputs
-* Analyzed files/artifacts are exported for later review
-* zlib, lzvn, lzfse compressed files are supported!
-* Native HFS & APFS parser
-* Reads the Spotlight database and Unified Logging (tracev3) files
-
-So far, we've tested this on macOS 10.9 (Mavericks) through 10.15 (Catalina).
-
-### Running mac_apt
-
-There are 3 main launch scripts
+There are 4 main launch scripts. mac_apt now includes ios_apt.
 
 | Script | When to use? |
 | ------ | --------     |
+| ios_apt.py | Use with iOS/iPadOS full file system image (extracted to a folder) as input. For ios_apt info, click [here](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage-ios_apt) |  
 | mac_apt.py | Use with full disk/volume images (or mounted or live systems) as input |
 | mac_apt_artifact_only.py | Use with individual artifact files as input. This is when you do not have the full image but you have key files like com.apple.airport.preferences.plist to analyze. (Not every plugin supports this!) |
-| mac_apt_mounted_sys_data.py | Use this if you have a macOS 10.15 or higher image mounted. In 10.15, you have two separate volumes for SYSTEM and DATA. This script accepts two mounted paths for SYSTEM and DATA volumes.  |
+| mac_apt_mounted_sys_data.py | Use this if you have a macOS 10.15 or higher image mounted. In 10.15, you have two separate volumes for SYSTEM and DATA. This script accepts two mounted paths for SYSTEM and DATA volumes.  |  
 
 Running the -h option will show you the optional and required parameters.
 
