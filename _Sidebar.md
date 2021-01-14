@@ -1,11 +1,11 @@
 **Getting Started**  
 - [Introduction](https://github.com/ydkhatri/mac_apt/wiki/)
+- [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3)   
 - [Sample Usage](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage)
    - [ios_apt](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage-ios_apt)  
    - Artifact Only Mode
    - Mounted System Data Mode
 - [Interpreting Output](https://github.com/ydkhatri/mac_apt/wiki/Interpreting-output)  
-- [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3)   
 - [Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)
    -  [Plugin Issues](https://github.com/ydkhatri/mac_apt/wiki/Plugin-Issues)  
 
