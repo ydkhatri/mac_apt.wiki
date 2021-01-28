@@ -139,8 +139,8 @@ Now the same with DEBUG logging for more information (good when investigating bu
 ## Using MOUNTED option
 
 ### Run mac_apt LIVE (no image) to get artifacts from local machine
-`python mac_apt.py -o ~\output -x MOUNTED \ FAST`
+`python mac_apt.py -o ~/output -x MOUNTED / FAST`
 
 ### Run mac_apt on another disk mounted to local machine
-`python mac_apt.py -o ~\output -x MOUNTED ~\mounted\root\ FAST`  
-Here `~\mounted\root\` is the root of the mounted evidence disk.
+`python mac_apt.py -o ~/output -x MOUNTED ~/mounted/root/ FAST`  
+Here `~/mounted/root/` is the root of the mounted evidence disk.
