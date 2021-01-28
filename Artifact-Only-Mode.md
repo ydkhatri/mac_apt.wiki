@@ -1,4 +1,4 @@
-Use this tool when you don't have a full disk/volume image. Let's say you've only gathered files and folders for certain artifacts of interest. In that case, this is the tool for you. For example, let's say you only pulled out the spotlight folder or the Notes Sqlite database (ideally its folder), and you want to just process that specific artifact. 
+Use this tool when you don't have a full disk/volume image. Let's say you've only gathered files and folders for certain artifacts of interest. In that case, this is the tool for you. For example, let's say you only pulled out the spotlight folder or the Notes Sqlite database (ideally its folder, so you get all accompanying -wal or -journal files too), and you want to just process that specific artifact. 
 
 ## Usage
 Here is the basic syntax.  
