@@ -4,7 +4,7 @@ Use this tool when you don't have a full disk/volume image. Let's say you've onl
 Here is the basic syntax.  
 `mac_apt_artifact_only.exe -i INPUT_PATH -o OUTPUT_PATH PLUGIN_NAME`
 
-Running the __-h__ option will show you the optional and required parameters, as well as all plugins.
+Running the __-h__ option will show you the optional and required parameters, as well as all available plugins.
 <details><summary>See output of <B>mac_apt_artifact_only -h</B> option</summary>  
 
 ```
