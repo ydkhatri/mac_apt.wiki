@@ -97,15 +97,15 @@ Here is how you can run a plugin. Let us assume a few parameters to understand t
 | ---------- | -------- | ------- |
 | Input path | W:\notes\NoteStore.sqlite | **-i W:\notes\NoteStore.sqlite** |
 | Output path (where output goes) | C:\output | **-o C:\output** |
-| Optional Output type(s) | excel | **-x** |
-| Optional Log type | debug | **-l DEBUG** |
+| _Optional_ Output type(s) | excel | **-x** |
+| _Optional_ Log type | debug | **-l DEBUG** |
 | Plugin to run | notes | **NOTES** |
 
 It is best to write the commands out in this same order as shown below.   
 `mac_apt_artifact_only.exe -i W:\notes\NoteStore.sqlite -o C:\output -x -l DEBUG NOTES`
 
 ## Using plugin_help
-Most plugins will give you some information about the kind and location of file(s) that they need to run. This can be obtained using the __-plugin_help__ option. For example, if you need to know about NOTES, run the following command:  
+Most plugins will give you some information about the kind and location of file(s) that they need to run. This can be obtained using the __--plugin_help__ option. For example, if you need to know about NOTES, run the following command:  
 ```
 mac_apt_artifact_only.exe --plugin_help NOTES
 
