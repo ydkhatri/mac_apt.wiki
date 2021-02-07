@@ -86,7 +86,7 @@ chmod u+x mac_aptInstall-macOS-v21.sh
 
 Install [Homebrew](https://brew.sh/). You will need this to install the other components.
 
-### Install python3.7, pip & git
+### Install python3.x, pip & git
 macOS already ships with python 2.7, however it does not come with pip or python dev libraries. It is not recommended to try to alter the installed python framework or upgrade any of the installed packages. There is also the fact that many of these packages are under System Integrity Protection and macOS will not let you alter them! So we install another instance of python using brew, this will automatically get pip and python-devel. Let's also install git with brew.
 
     brew install python3 git
