@@ -4,7 +4,7 @@ There are 3 main mac_apt launch scripts. For ios_apt usage click [here](https://
 | ------ | --------     |
 | mac_apt.py | Use with full disk/volume images as input |
 | mac_apt_artifact_only.py | Use with individual artifact files as input. This is when you do not have the full image but you have key files like com.apple.airport.preferences.plist to analyze. (Not every plugin is supported in this mode!) |
-| mac_apt_mounted_sys_data.py | If you need to run mac_apt on a macOS 10.15 (Catalina) mounted image and you have two mount points (one for SYSTEM volume and other for DATA volume), then use this script. It is the same as mac_apt MOUNTED mode but allows you to specify two separate mounted locations. |
+| mac_apt_mounted_sys_data.py | If you need to run mac_apt on a macOS 10.15+ (Catalina or higher) mounted image and you have two mount points (one for SYSTEM volume and other for DATA volume), then use this script. It is the same as mac_apt MOUNTED mode but allows you to specify two separate mounted locations. |
 
 Running the __-h__ option will show you the optional and required parameters.
 <details><summary>See output of `-h` option</summary>
