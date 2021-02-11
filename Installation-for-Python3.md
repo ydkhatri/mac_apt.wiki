@@ -11,7 +11,7 @@ Use these links to jump to instructions for your OS:
 Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe** Run the following command
 
 
-`pip install anytree biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography  pybindgen==0.21.0 pillow pyliblzfse`
+`pip install anytree biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography pybindgen==0.21.0 pillow pyliblzfse nska_deserialize`
 
 For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install a custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
 
@@ -60,7 +60,7 @@ Then compile and install:
     cd ..
 
 ### Install other dependencies  
-`pip3 install anytree biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodome cryptography pybindgen==0.21.0 pillow pyliblzfse`
+`pip3 install anytree biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pytsk3==20170802 libvmdk-python==20181227 pycryptodome cryptography pybindgen==0.21.0 pillow pyliblzfse nska_deserialize`
 
 Thats it! Test this by running  
   
@@ -126,7 +126,7 @@ Unzip and compile:
 ### Installing other dependencies
 
 `pip install anytree biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography 
-pybindgen==0.21.0 pillow pyliblzfse`
+pybindgen==0.21.0 pillow pyliblzfse nska_deserialize`
 
 ### Build, compile and Install pyaff4
 
