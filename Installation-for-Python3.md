@@ -54,7 +54,7 @@ Download libewf-20140807.tar.gz from [[https://github.com/libyal/libewf-legacy/r
 
 Then compile and install:
 
-    cd libewf-20140807
+    cd libewf-20140808
     python setup.py build
     python setup.py install
     cd ..
