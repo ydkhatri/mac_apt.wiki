@@ -13,6 +13,15 @@ Use pip to install these dependencies. On windows, this will be found under your
 
 `pip install anytree biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography pybindgen==0.21.0 pillow pyliblzfse nska_deserialize`
 
+#### Installing fastchunking (required for pyaff4)
+
+fastchunking requires the VC++ compiler to be installed. Installation via pip will fail, so you need to install it manually.   
+Download installation from [here](https://files.pythonhosted.org/packages/64/89/f9ede0f8c27c34ca7794beb3eede54aa630e7a1be9449aede50100db10ab/fastchunking-0.0.3.tar.gz). Then unzip, browse to the folder on the Command prompt and run the following commands:
+```
+python3 setup.py build
+python3 setup.py install
+```
+#### Installing pyaff4
 For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install a custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
 
 Once downloaded, run `pip install pyaff4-0.31-yk.zip`. This should install pyaff4.
