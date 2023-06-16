@@ -8,28 +8,45 @@ Use these links to jump to instructions for your OS:
 # Windows 
 
 ### Installing code dependencies:
-Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe** Run the following command
+Use pip to install these dependencies. On windows, this will be found under your **python_install_folder\Scripts\pip.exe**  
+You will need the VC++ compiler to be installed as some dependencies need it. 
+Run the following command
 
 
-`pip install anytree biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography pybindgen==0.21.0 pillow pyliblzfse nska_deserialize`
+`pip install anytree biplist construct==2.9.45 xlsxwriter plistutils kaitaistruct lz4 pycryptodome cryptography pybindgen==0.21.0 pillow pyliblzfse nska_deserialize libvmdk-python pytsk3 libewf-python`
 
 #### Installing fastchunking (required for pyaff4)
 
-fastchunking requires the VC++ compiler to be installed. Installation via pip will fail, so you need to install it manually.   
+fastchunking requires the VC++ compiler to be installed. Installation via pip may fail due to a long path issue, so you can do either of the steps shown below.
+
+##### Try to fix issue by specifying a short path to temp folder
+On the command line redirect the TEMP and TMP folders as follows, then run pip. Just run the following commands to do so:
+```
+mkdir C:\temp1
+set TEMP=C:\temp1
+set TMP=C:\temp1
+pip install fastchunking
+rmdir /S /Q C:\temp1
+```
+
+If the above still fails, try manually installing as shown below. Otherwise skip that step.
+##### Install fastchunking manually   
 Download installation from [here](https://files.pythonhosted.org/packages/64/89/f9ede0f8c27c34ca7794beb3eede54aa630e7a1be9449aede50100db10ab/fastchunking-0.0.3.tar.gz). Then unzip, browse to the folder on the Command prompt and run the following commands:
 ```
 python3 setup.py build
 python3 setup.py install
+
 ```
+
 #### Installing pyaff4
 For pyaff4, uninstall any existing version you have using `pip uninstall pyaff4` Then install a custom version that implements some required functionality. Get this from here: [https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip](https://github.com/ydkhatri/mac_apt/raw/master/other_dependencies/pyaff4-0.31-yk.zip) It will download as pyaff4-0.31-yk.zip
 
 Once downloaded, run `pip install pyaff4-0.31-yk.zip`. This should install pyaff4.
 
-### Installing compiled dependencies:
-Navigate to the /Libraries_For_Windows folder of the source code. Choose one of the folders listed there, depending on your version of python (3.7/3.8) and platform (32/64). The folder names end with either 37 or 38 indicating version 3.7 or 3.8 of python. So for example if you are running the 32 bit version of python 3.7 (Default installation on windows gets you 32 bit python), then choose the folder **32bit_py37**. Copy all .pyd files contained in the chosen folder to your **<Python37_install_folder>\Lib\site-packages** folder. There are instructions contained in the Readme.txt file in that folder if you need more guidance. 
+~~### Installing compiled dependencies:~~
+~~Navigate to the /Libraries_For_Windows folder of the source code. Choose one of the folders listed there, depending on your version of python (3.7/3.8) and platform (32/64). The folder names end with either 37 or 38 indicating version 3.7 or 3.8 of python. So for example if you are running the 32 bit version of python 3.7 (Default installation on windows gets you 32 bit python), then choose the folder **32bit_py37**. Copy all .pyd files contained in the chosen folder to your **<Python37_install_folder>\Lib\site-packages** folder. There are instructions contained in the Readme.txt file in that folder if you need more guidance.~~ 
 
-Some of the dlls may have a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).
+~~Some of the dlls may have a VC++ dll dependency, so you may need to download and install [Microsoft Visual C++ 2015 Redistributable package](https://www.microsoft.com/en-in/download/details.aspx?id=48145).~~
 
 # Linux and Windows Subsystem for Linux (Bash.exe tested on Ubuntu/Win10)
 If you enable **Windows Subsystem for Linux** and then install Ubuntu from the Microsoft Store, you can use the same steps shown below (which also work on normal Ubuntu Linux). On windows, start by invoking **bash.exe**. On Linux, start a Terminal window.  
