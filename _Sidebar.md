@@ -1,6 +1,7 @@
 **Getting Started**  
 - [Introduction](https://github.com/ydkhatri/mac_apt/wiki/)
-- [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3)   
+- [Installation](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3)  
+  - [Installation-old](https://github.com/ydkhatri/mac_apt/wiki/Installation-for-Python3-old)  
 - [Sample Usage](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage)
    - [ios_apt](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage-ios_apt)  
    - [Artifact Only Mode](https://github.com/ydkhatri/mac_apt/wiki/Artifact-Only-Mode)  
