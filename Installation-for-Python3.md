@@ -67,10 +67,10 @@ You can deactivate the virtualenv when done with a simple `deactivate` command.
 ***
 # macOS (OSX)
 ### Automated installer  
-There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_apt_Install_macOS-v23.sh**_ from [here](https://drive.google.com/uc?export=download&id=1ebRuyZYgoDUQIuH6p2D5Q36943bxFJAR), then run the following commands on the Terminal to add execution permission to the file and run it. 
+There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_apt_Install_macOS-v24.sh**_ from [here](https://drive.google.com/uc?export=download&id=10cYmZ10w01QtrUYBfp6UEeY1gKqBOaXC), then run the following commands on the Terminal to add execution permission to the file and run it. 
 ```
-chmod u+x mac_apt_Install_macOS-v23.sh
-./mac_apt_Install_macOS-v23.sh
+chmod u+x mac_apt_Install_macOS-v24.sh
+./mac_apt_Install_macOS-v24.sh
 ```
 **Note: Every time you need to run the script you have to open a terminal, browse to the mac_apt folder and activate the virtualenv with the command  
 `source env/bin/activate`**
