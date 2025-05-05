@@ -1,6 +1,6 @@
 **Standalone compiled binaries are available for Windows (under Releases), this guide is only for running mac_apt from source code. Please follow the instructions in exact order.**  
 
-It is recommended to use Python **3.10**. _Note that <ins>3.11 is currently not supported </ins>due to a dependency that does not support it._
+It is recommended to use Python **3.12**. However 3.13 has also been tested to work just fine.  
 
 Download (or git clone) mac_apt from github, then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all automatically.
 
@@ -8,7 +8,7 @@ The recommended method of installation is now via PIP. Run `pip` with the follow
 ```
 pip install -r requirements.txt
 ```
-_Use a version of pip specific to your installation when you have multiple python versions installed. Eg: `pip3.10`_
+_Use a version of pip specific to your installation when you have multiple python versions installed. Eg: `pip3.12`_
 
 If you have issues, use these links to jump to specific instructions for your OS:  
 [Windows](#windows), [Linux & Windows Subsystem for Linux](#linux-and-windows-subsystem-for-linux-bashexe-tested-on-ubuntuwin10), [macOS](#macos-osx)  
@@ -36,12 +36,12 @@ rmdir /S /Q C:\temp1
 If you enable **Windows Subsystem for Linux** and then install Ubuntu from the Microsoft Store, you can use the same steps shown below (which also work on normal Ubuntu Linux). On windows, start by invoking **bash.exe**. On Linux, start a Terminal window.  
 
 `sudo apt update`  
-`sudo apt install python3.10-pip python3.10-virtualenv python3.10-dev libbz2-dev zlib1g-dev`  
+`sudo apt install python3.12-pip python3.12-virtualenv python3.12-dev libbz2-dev zlib1g-dev`  
 
 ### Setting up a virtual environment  
 In order to avoid confusion about python libraries, we will lock down our environment using virtualenv. This way any dependencies we install/upgrade/remove will only affect that instance and nothing else. This will avoid hours of frustration later!  
 ```
-sudo pip3.10 install virtualenv
+sudo pip3.12 install virtualenv
 virtualenv env
 source env/bin/activate
 ```
@@ -52,7 +52,7 @@ source env/bin/activate
 
 ```
 cd mac_apt
-pip3.10 install -r requirements.txt
+pip3.12 install -r requirements.txt
 ```  
 
 Thats it! Test this by running  
@@ -67,10 +67,10 @@ You can deactivate the virtualenv when done with a simple `deactivate` command.
 ***
 # macOS (OSX)
 ### Automated installer  
-There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_apt_Install_macOS-v24.sh**_ from [here](https://drive.google.com/uc?export=download&id=10cYmZ10w01QtrUYBfp6UEeY1gKqBOaXC), then run the following commands on the Terminal to add execution permission to the file and run it. 
+There is an automated install script that will download and install mac_apt and all dependencies. If you wish to use that, download _**mac_apt_Install_macOS.sh**_ from [here](https://github.com/ydkhatri/mac_apt/blob/master/macos_installer/mac_apt_Install_macOS.sh), then run the following commands on the Terminal to add execution permission to the file and run it. 
 ```
-chmod u+x mac_apt_Install_macOS-v24.sh
-./mac_apt_Install_macOS-v24.sh
+chmod u+x mac_apt_Install_macOS.sh
+./mac_apt_Install_macOS.sh
 ```
 **Note: Every time you need to run the script you have to open a terminal, browse to the mac_apt folder and activate the virtualenv with the command  
 `source env/bin/activate`**
@@ -78,19 +78,19 @@ chmod u+x mac_apt_Install_macOS-v24.sh
 
 Install [Homebrew](https://brew.sh/). You will need this to install the other components.
 
-### Install python3.10, pip & git
+### Install python3.12, pip & git
 
-    brew install python3.10 git
+    brew install python3.12 git
 
 In order to avoid confusion about python libraries, we will lock down our environment using virtualenv. This way any 
 dependencies we install/upgrade/remove will only affect that instance and nothing else. This will avoid hours of frustration later!
 
-    sudo pip3.10 install --upgrade virtualenv
+    sudo pip3.12 install --upgrade virtualenv
 
 Now go to the extracted mac_apt (source code) folder, from here create the virtual environment, we just call it 'env' here.
 
     cd mac_apt
-    virtualenv --python python3.10  env
+    virtualenv --python python3.12  env
 
 Now activate 'env' with command:
 
@@ -102,7 +102,7 @@ Your environment is setup and ready for use. When you are done with the rest of 
 
 ```
 cd mac_apt
-pip3.10 install -r requirements.txt
+pip3.12 install -r requirements.txt
 ```
 You should not need 'sudo' here, as its only writing to our custom environment.
 
