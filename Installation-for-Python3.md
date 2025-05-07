@@ -112,6 +112,13 @@ Now that all dependencies are installed, you can run `python mac_apt.py -h` to r
 `source env/bin/activate`**
 ***
 
+## Possible installation Errors
+
+If you are running Xcode version 16.3 or above (for the compilation tools), then you may get errors. Try downgrading to Xcode 16.2 and try again. You can check the version of Xcode's commandline tools via the command:
+```
+pkgutil --pkg-info=com.apple.pkg.CLTools_Executables | grep version
+```
+
 ## Possible run-time Errors
 
 For run-time problems, see [Known-issues-and-Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds).
