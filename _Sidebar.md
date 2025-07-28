@@ -5,6 +5,7 @@
 - [Sample Usage](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage)
    - [ios_apt](https://github.com/ydkhatri/mac_apt/wiki/Sample-Usage-ios_apt)  
    - [Artifact Only Mode](https://github.com/ydkhatri/mac_apt/wiki/Artifact-Only-Mode)  
+   - [Using compiled app/exe] (https://github.com/ydkhatri/mac_apt/wiki/Using-compiled-code-(exe-app))
    - Mounted System Data Mode
 - [Interpreting Output](https://github.com/ydkhatri/mac_apt/wiki/Interpreting-output)  
 - [Issues & Workarounds](https://github.com/ydkhatri/mac_apt/wiki/Known-issues-and-Workarounds)
