@@ -36,7 +36,7 @@ rmdir /S /Q C:\temp1
 If you enable **Windows Subsystem for Linux** and then install Ubuntu from the Microsoft Store, you can use the same steps shown below (which also work on normal Ubuntu Linux). On windows, start by invoking **bash.exe**. On Linux, start a Terminal window.  
 
 `sudo apt update`  
-`sudo apt install python3.12-pip python3.12-virtualenv python3.12-dev libbz2-dev zlib1g-dev`  
+`sudo apt install python3.12-pip python3.12-virtualenv python3.12-dev libbz2-dev zlib1g-dev build-essential`  
 
 ### Setting up a virtual environment  
 In order to avoid confusion about python libraries, we will lock down our environment using virtualenv. This way any dependencies we install/upgrade/remove will only affect that instance and nothing else. This will avoid hours of frustration later!  
