@@ -10,6 +10,22 @@ If you are using the MOUNTED option to process the local disk on macOS Mojave (1
 and adding **Terminal** to the list of applications allowed.
 You can read more about it [here](http://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/).
 
+Even after granting it permissions to files, macOS will not allow access to certain files. 
+You may see errors in the output like so: 
+```
+MAIN.HELPERS.MACINFO|ERROR|Error opening file : /private/var/networkd/db/netusage.sqlite
+Traceback (most recent call last):
+  File "/Users/superman/Desktop/code/mac_apt/plugins/helpers/macinfo.py", line 1658, in Open
+    file = MountedFile().open(mounted_path, 'rb')
+  File "/Users/superman/Desktop/code/mac_apt/plugins/helpers/macinfo.py", line 1354, in open
+    self._file  = open(file_path, mode)
+                  ~~~~^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted: '/private/var/networkd/db/netusage.sqlite'
+```
+
+You will need to turn off System Integrity Protection (SIP) to be able to access these files. Follow Apple's instructions [here](https://developer.apple.com/documentation/security/disabling-and-enabling-system-integrity-protection)
+
+
 # Other Errors
 ## VMDK related
 ```MAIN-ERROR-Failed to load image. Error Details are: Unable to locate all extent data files.```  
