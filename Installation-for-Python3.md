@@ -114,9 +114,23 @@ Now that all dependencies are installed, you can run `python mac_apt.py -h` to r
 
 ## Possible installation Errors
 
-If you are running Xcode version 16.3 or above (for the compilation tools), then you may get errors. Try downgrading to Xcode 16.2 and try again. You can check the version of Xcode's commandline tools via the command:
+### fastchunking
+
+When installing the `fastchunking` module (mostly on intel macs), one might encounter the following error.
+
 ```
-pkgutil --pkg-info=com.apple.pkg.CLTools_Executables | grep version
+      lib/rabinkarp.h:18:10: fatal error: 'algorithm' file not found
+         18 | #include <algorithm>
+            |          ^~~~~~~~~~~
+      1 error generated.
+      error: command '/usr/bin/clang++' failed with exit code 1
+```
+This is due to corrupted or missing libraries in the Xcode installation. Running the following commands should fix this:
+
+```
+export CPATH="/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include"
+sudo rm -rf /Library/Developer/CommandLineTools
+xcode-select --install
 ```
 
 ## Possible run-time Errors
