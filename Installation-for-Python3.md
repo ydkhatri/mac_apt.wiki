@@ -17,11 +17,15 @@ If you have issues, use these links to jump to specific instructions for your OS
 
 ### Installing code dependencies:
 On windows, `pip.exe` will be found under your **python_install_folder\Scripts\pip.exe**  
-You will need the VC++ compiler to be installed as some dependencies need it. For more information on this, see [here](https://wiki.python.org/moin/WindowsCompilers#Compilers_Installation_and_configuration).  
+You will need the VC++ compiler to be installed as some dependencies need it. For more information on this, see [here](https://wiki.python.org/moin/WindowsCompilers#Compilers_Installation_and_configuration) or follow the below instruction. 
+
+#### Visual Studio Build Tools for C++
+Install from [here] (https://visualstudio.microsoft.com/visual-cpp-build-tools/). Once downloaded, run it to start the Visual Studio installation. Here you only need to select and install these parts:
+- Desktop Development with C++
 
 #### Errors installing fastchunking (required for pyaff4)
 
-Installation via pip may fail due to a long path issue which can be easily fixed by setting the temporary path environment variable to a folder at the root of the disk.
+Installation via pip ~~may~~ fail due to a long path issue which can be easily fixed by setting the temporary path environment variable to a folder at the root of the disk.
 
 On the command line redirect the TEMP and TMP folders as follows, then run pip. Just run the following commands to do so:
 
