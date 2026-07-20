@@ -1,6 +1,6 @@
 **Standalone compiled binaries are available for Windows (under Releases), this guide is only for running mac_apt from source code. Please follow the instructions in exact order.**  
 
-It is recommended to use Python **3.12**. However 3.13 has also been tested to work just fine.  
+It is recommended to use Python **3.12** or higher.   
 
 Download (or git clone) mac_apt from github, then follow this document to install the dependencies. If you are on macos, there is an installer shell script that does it all automatically.
 
