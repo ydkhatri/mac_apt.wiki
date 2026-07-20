@@ -24,10 +24,21 @@ You will need the VC++ compiler to be installed as some dependencies need it. Fo
 Installation via pip may fail due to a long path issue which can be easily fixed by setting the temporary path environment variable to a folder at the root of the disk.
 
 On the command line redirect the TEMP and TMP folders as follows, then run pip. Just run the following commands to do so:
+
+If using cmd, do this:
 ```
 mkdir C:\temp1
 set TEMP=C:\temp1
 set TMP=C:\temp1
+pip install -r requirements.txt
+rmdir /S /Q C:\temp1
+```
+
+If using PowerShell:
+```
+mkdir C:\temp1
+$env:TEMP = "C:\temp1"
+$env:TMP = "C:\temp1"
 pip install -r requirements.txt
 rmdir /S /Q C:\temp1
 ```
